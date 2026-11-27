@@ -383,7 +383,7 @@ class _MatchingScreenState extends State<MatchingScreen>
       }
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text('📌 "${currentPair.english}" öğrenilecek kelimeler havuzuna eklendi!'),
+          content: Text('"${currentPair.english}" öğrenilecek kelimeler havuzuna eklendi!'),
           duration: const Duration(milliseconds: 1300),
           backgroundColor: AppColors.cardNavy,
           behavior: SnackBarBehavior.floating,
@@ -556,7 +556,7 @@ class _MatchingScreenState extends State<MatchingScreen>
                 title: 'Metin Okuma',
                 description: 'Seviyeli metinleri oku, kilit kelimeleri öğren ve anlama sorularını çöz!',
                 color: Colors.orangeAccent,
-                badge: 'Yeni 📰',
+                badge: 'Yeni',
                 onTap: () {
                   setState(() => _currentState = MatchScreenState.reading);
                 },
@@ -1560,9 +1560,16 @@ class _MatchingScreenState extends State<MatchingScreen>
               borderRadius: BorderRadius.circular(16),
               border: Border.all(color: AppColors.cardBorder),
             ),
-            child: Text(
-              '🏆 $xp',
-              style: const TextStyle(color: AppColors.white, fontWeight: FontWeight.bold, fontSize: 12),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const Icon(Icons.emoji_events, color: AppColors.yellow, size: 14),
+                const SizedBox(width: 4),
+                Text(
+                  xp,
+                  style: const TextStyle(color: AppColors.white, fontWeight: FontWeight.bold, fontSize: 12),
+                ),
+              ],
             ),
           ),
         ],

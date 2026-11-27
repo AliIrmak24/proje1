@@ -14,7 +14,13 @@ Kelime listesi ve seviyeler: The CEFR-J Wordlist Version 1.5. Compiled by Yukio 
 
 Örnek cümleler: Tatoeba katılımcıları, CC BY 2.0 FR. Her cümlenin numarası ve yazarı kelime kartında gösterilir.
 
-Sözlük verisi CC BY-SA 4.0 koşullarıyla paylaşılır: creativecommons.org/licenses/by-sa/4.0''';
+Sözlük verisi CC BY-SA 4.0 koşullarıyla paylaşılır: creativecommons.org/licenses/by-sa/4.0
+
+Okuma metinleri SözEğitim için özgün olarak yazılmıştır.
+
+YAZI TİPİ
+
+Poppins, The Poppins Project Authors, SIL Open Font License 1.1: openfontlicense.org''';
 
 const String _helpText = '''Kelime kartları nasıl çalışır?
 Bildiğin kelimeler giderek daha uzun aralıklarla karşına çıkar: 1, 3, 7, 14 ve 30 gün. Bilemediğin kelime kısa süre sonra yeniden gelir.
@@ -33,6 +39,9 @@ Kullanıcı adı, e-posta ve şifrenin geri çevrilemez özeti. İsteğe bağlı
 
 Kullanım amacı
 Bu bilgiler yalnızca hesabını yönetmek, öğrenme ilerlemeni göstermek ve skor tablosu ile arkadaş özelliklerini çalıştırmak için kullanılır. Üçüncü taraflarla paylaşılmaz, reklam amacıyla kullanılmaz.
+
+Bağlantılar
+Uygulama yalnızca SözEğitim sunucusuyla iletişim kurar. Yazı tipi, çevrimdışı sözlük ve okuma metinleri uygulamayla birlikte gelir. Sesli okuma cihazın veya tarayıcının kendi ses motorunu kullanır.
 
 Görünürlük
 Kullanıcı adın, seviyen ve XP'n skor tablosunda ve kullanıcı aramalarında görünür.

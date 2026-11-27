@@ -43,6 +43,24 @@ cp backend_python/app/data/reading_articles.json sozegitim-frontend_temel-2/asse
 İlk komut her metnin kelime seviyesini raporlar; testler, tanınan kelimelerin en az %90'ının metnin seviyesinde
 veya altında olmasını ve uygulamadaki kopyanın sunucudakiyle aynı olmasını denetler.
 
+## Yazı tipi
+
+`sozegitim-frontend_temel-2/assets/fonts/` altındaki Poppins dosyaları
+[google/fonts](https://github.com/google/fonts/tree/main/ofl/poppins) deposundan alınmıştır.
+Telif: The Poppins Project Authors. Lisans: [SIL Open Font License 1.1](https://openfontlicense.org)
+(metni aynı klasörde `OFL.txt`). Yazı tipi uygulamayla birlikte gelir, çalışırken internetten indirilmez.
+
+Web sürümünde Flutter motorunun yedek yazı tipi olan Roboto (The Roboto Project Authors, SIL OFL 1.1)
+`web/fonts/roboto/` altından sunulur; `web/flutter_bootstrap.js` motoru bu klasöre yönlendirir.
+Motor dosyalarının (CanvasKit) da Google'dan değil sunucudan gelmesi için web sürümü şöyle derlenir:
+
+```bash
+cd sozegitim-frontend_temel-2
+flutter build web --no-web-resources-cdn
+```
+
+Arayüz metinlerinde emoji kullanılmaz; emoji yazı tipi gerektirdiği için tarayıcı onu dışarıdan indirmeye çalışır.
+
 ## Sözlüğü yeniden üretmek
 
 Kaynak dosyaların beklenen yerleşimi `backend_python/build_dictionary.py` dosyasının başında yazılıdır.

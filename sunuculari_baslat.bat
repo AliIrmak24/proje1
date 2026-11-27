@@ -35,7 +35,7 @@ echo Sunucular calisiyor, bu pencereyi KAPATMAYIN. Simge durumuna kucultebilirsi
 echo.
 
 if not exist "sozegitim-frontend_temel-2\build\web\index.html" (
-    echo [UYARI] Web derlemesi yok. Olusturmak icin: cd sozegitim-frontend_temel-2 ^&^& flutter build web
+    echo [UYARI] Web derlemesi yok. Olusturmak icin: cd sozegitim-frontend_temel-2 ^&^& flutter build web --no-web-resources-cdn
     echo.
 )
 

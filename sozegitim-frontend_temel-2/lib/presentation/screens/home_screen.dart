@@ -99,7 +99,7 @@ class _HomeScreenState extends State<HomeScreen> {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text(earnedXp > 0 ? 'Tebrikler! Doğru cevap (+$earnedXp XP) 🎉' : 'Tebrikler! Doğru cevap 🎉'),
+          content: Text(earnedXp > 0 ? 'Tebrikler! Doğru cevap (+$earnedXp XP)' : 'Tebrikler! Doğru cevap'),
           backgroundColor: Colors.green,
           duration: const Duration(milliseconds: 1200),
           behavior: SnackBarBehavior.floating,

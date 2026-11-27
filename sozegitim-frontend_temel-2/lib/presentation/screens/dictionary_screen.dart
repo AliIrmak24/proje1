@@ -424,7 +424,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                             onPressed: () async {
                               try {
                                 await _saveNote(word, noteController.text.trim());
-                                saveMessage = 'Kaydedildi ✓';
+                                saveMessage = 'Kaydedildi';
                               } catch (_) {
                                 saveMessage = 'Kaydedilemedi, bağlantını kontrol et';
                               }

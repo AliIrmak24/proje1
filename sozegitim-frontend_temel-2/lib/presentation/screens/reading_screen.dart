@@ -99,7 +99,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(earnedXp > 0
-            ? 'Tebrikler! $correct/$total doğru (+$earnedXp XP) 🏆'
+            ? 'Tebrikler! $correct/$total doğru (+$earnedXp XP)'
             : 'Okuma tamamlandı: $correct/$total doğru'),
         backgroundColor: passed ? Colors.green : AppColors.cardNavy,
         behavior: SnackBarBehavior.floating,
