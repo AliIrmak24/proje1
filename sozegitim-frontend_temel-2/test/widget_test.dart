@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:sozegitim/core/network/api_client.dart';
 import 'package:sozegitim/data/models/user_model.dart';
@@ -69,6 +70,46 @@ void main() {
       await tester.pump(const Duration(seconds: 1));
       expect(tester.takeException(), isNull, reason: '${screen.runtimeType}');
     }
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 30));
+  });
+
+  testWidgets('okuma metni açılır ve kelimeye dokununca anlamı gösterilir', (WidgetTester tester) async {
+    // Önceki testlerden kalan SharedPreferences örneği bu testin zamanında tamamlanmaz
+    SharedPreferences.setMockInitialValues({});
+    tester.view.physicalSize = const Size(700, 1400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(
+      ChangeNotifierProvider(
+        create: (_) => AuthProvider(apiClient: ApiClient()),
+        child: MaterialApp(home: ReadingScreen(onGoBack: () {})),
+      ),
+    );
+    // Sunucu yokken metinler uygulamayla gelen kopyadan yüklenir
+    for (var i = 0; i < 100 && find.text('My Family').evaluate().isEmpty; i++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.text('0 / 36 metin okundu'), findsOneWidget);
+    await tester.tap(find.text('My Family'));
+    await tester.pump();
+
+    expect(find.text('Anlama Soruları'), findsOneWidget);
+    expect(find.text('SözEğitim için yazılmış özgün metin.'), findsOneWidget);
+
+    // "teacher" anahtar kelime olduğu için sözlüğe ulaşılamasa da metnin çevirisi gösterilir
+    final paragraph = find.byWidgetPredicate(
+      (widget) => widget is RichText && widget.text.toPlainText().startsWith('My father is a teacher'),
+    );
+    expect(paragraph, findsOneWidget);
+    await tester.tapOnText(find.textRange.ofSubstring('teacher').first);
+    await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('öğretmen'), findsWidgets);
+    expect(tester.takeException(), isNull);
+
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 30));
   });

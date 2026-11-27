@@ -14,6 +14,7 @@ from app.api.endpoints.note_router import router as note_router
 from app.api.endpoints.quiz_router import router as quiz_router
 from app.api.endpoints.friend_router import router as friend_router
 from app.api.endpoints.learn_router import router as learn_router
+from app.api.endpoints.reading_router import router as reading_router
 from app.models.dictionary import DictionaryWord
 from app.models.user import User
 from app.schema_upgrade import upgrade_schema
@@ -67,6 +68,7 @@ app.include_router(user_router, prefix="/api/users", tags=["Kullanıcı & Giriş
 app.include_router(word_router, prefix="/api/words", tags=["Sözlük"])
 app.include_router(quiz_router, prefix="/api/quiz", tags=["Yarışma, Quiz & Liderlik"])
 app.include_router(learn_router, prefix="/api/learn", tags=["Aralıklı Tekrar"])
+app.include_router(reading_router, prefix="/api/reading", tags=["Okuma"])
 app.include_router(friend_router, prefix="/api/friends", tags=["Arkadaşlar & Sosyal"])
 app.include_router(note_router, prefix="/api/notes", tags=["Kelimelerim & Notlar"])
 

@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 from app.repository.user_repository import _escape_like
 from app.schemas.word_schema import WordResponse
 from app.models.dictionary import DictionaryWord
+from app.services.lemma import lemma_candidates
 
 CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
 
@@ -79,6 +80,16 @@ class WordService:
             if len(selected) == count:
                 break
         return [to_word_response(w) for w in selected.values()]
+
+    def lookup_word(self, db: Session, word: str) -> WordResponse:
+        """Metinde geçen çekimli kelimeyi ("walked") sözlükteki kök biçimiyle ("walk") bulur."""
+        candidates = lemma_candidates(word)
+        rows = db.query(DictionaryWord).filter(func.lower(DictionaryWord.word).in_(candidates)).all()
+        by_word = {row.word.lower(): row for row in rows}
+        for candidate in candidates:
+            if candidate in by_word:
+                return to_word_response(by_word[candidate])
+        raise HTTPException(status_code=404, detail=f"'{word.strip()}' kelimesi sözlükte bulunamadı.")
 
     def search_word(self, db: Session, word: str) -> WordResponse:
         clean_word = word.strip()

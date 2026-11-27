@@ -77,6 +77,21 @@ class LearningService:
 
         return items
 
+    def add_word(self, db: Session, user: User, word_id: int) -> bool:
+        """Kelimeyi hemen tekrar edilecek yeni bir kart olarak ekler."""
+        if not db.query(DictionaryWord.id).filter(DictionaryWord.id == word_id).first():
+            raise ValueError("Kelime bulunamadı")
+        exists = db.query(UserWordProgress.id).filter(
+            UserWordProgress.user_id == user.id, UserWordProgress.word_id == word_id
+        ).first()
+        if exists:
+            return False
+        db.add(UserWordProgress(
+            user_id=user.id, word_id=word_id, box=0, correct_count=0, wrong_count=0, next_review=utcnow()
+        ))
+        db.commit()
+        return True
+
     def review(self, db: Session, user: User, review: LearnReviewRequest) -> dict:
         if not db.query(DictionaryWord.id).filter(DictionaryWord.id == review.word_id).first():
             raise ValueError("Kelime bulunamadı")

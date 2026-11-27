@@ -7,7 +7,7 @@ from typing import List, Optional
 from app.database import get_db
 from app.api.deps import get_current_user
 from app.models.user import User
-from app.schemas.quiz_schema import LearnReviewRequest, LearnReviewResponse, LearnStatsResponse, LearnWord
+from app.schemas.quiz_schema import LearnAddRequest, LearnAddResponse, LearnReviewRequest, LearnReviewResponse, LearnStatsResponse, LearnWord
 from app.services.learning_service import LearningService
 
 router = APIRouter()
@@ -30,6 +30,17 @@ def review_word(
 ):
     try:
         return learning_service.review(db, current_user, review)
+    except ValueError as e:
+        raise HTTPException(status_code=404, detail=str(e))
+
+@router.post("/add", response_model=LearnAddResponse, summary="Kelimeyi tekrar kartlarına ekle")
+def add_word(
+    request: LearnAddRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
+):
+    try:
+        return {"added": learning_service.add_word(db, current_user, request.word_id)}
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
 

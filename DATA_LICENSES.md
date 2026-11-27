@@ -26,6 +26,23 @@ The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of For
 
 Uygulama içinde atıflar **Ayarlar > Hakkımızda** ekranında ve kelime kartlarında gösterilir.
 
+## Okuma metinleri
+
+`backend_python/app/data/reading_articles.json` dosyasındaki metinler SözEğitim için özgün olarak yazılmıştır
+ve dışarıdan alınmış içerik barındırmaz. Açık lisanslı bir kaynaktan uyarlanan metin eklenirse kaydın `source`
+alanına başlık, yazar, adres ve lisans yazılır; uygulama bunu metnin altında gösterir. Ticari kullanımı yasaklayan
+(NC) veya türetmeyi yasaklayan (ND) lisanslı metinler eklenmemelidir.
+
+Metinler değiştirildikten sonra:
+
+```bash
+python backend_python/check_reading_levels.py
+cp backend_python/app/data/reading_articles.json sozegitim-frontend_temel-2/assets/reading_articles.json
+```
+
+İlk komut her metnin kelime seviyesini raporlar; testler, tanınan kelimelerin en az %90'ının metnin seviyesinde
+veya altında olmasını ve uygulamadaki kopyanın sunucudakiyle aynı olmasını denetler.
+
 ## Sözlüğü yeniden üretmek
 
 Kaynak dosyaların beklenen yerleşimi `backend_python/build_dictionary.py` dosyasının başında yazılıdır.

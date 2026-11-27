@@ -15,4 +15,10 @@ class Speaker {
       // Ses motoru olmayan cihazlarda sessizce devam edilir
     }
   }
+
+  static Future<void> stop() async {
+    try {
+      await _tts.stop();
+    } catch (_) {}
+  }
 }

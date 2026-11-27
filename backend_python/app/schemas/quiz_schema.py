@@ -66,6 +66,12 @@ class LearnReviewRequest(BaseModel):
     word_id: int
     known: bool
 
+class LearnAddRequest(BaseModel):
+    word_id: int
+
+class LearnAddResponse(BaseModel):
+    added: bool  # Kelime zaten kartlardaysa False
+
 class LearnReviewResponse(QuizSubmitResponse):
     box: int
     next_review_days: float

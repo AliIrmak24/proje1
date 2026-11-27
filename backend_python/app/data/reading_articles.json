@@ -1,0 +1,758 @@
+[
+  {
+    "id": "a1-my-family",
+    "title": "My Family",
+    "turkish_title": "Ailem",
+    "level": "A1",
+    "category": "Günlük Hayat",
+    "content": "Hello! My name is Deniz. I am ten years old. I live in a small house with my family.\n\nMy father is a teacher. He is tall and he has short black hair. My mother is a doctor. She works at a big hospital. She is very kind.\n\nI have one brother and one sister. My brother is fifteen. He likes football and music. My sister is five. She likes cats and she loves her red ball.\n\nOn Sunday we eat breakfast together. We talk, we laugh and we drink tea. I love my family.",
+    "turkish_summary": "Deniz on yaşında ve ailesiyle küçük bir evde yaşıyor. Babası öğretmen, annesi doktor. Bir erkek ve bir kız kardeşi var. Pazar günleri birlikte kahvaltı yapıyorlar.",
+    "key_words": [
+      {"word": "family", "translation": "aile"},
+      {"word": "teacher", "translation": "öğretmen"},
+      {"word": "hospital", "translation": "hastane"},
+      {"word": "kind", "translation": "nazik, iyi kalpli"},
+      {"word": "breakfast", "translation": "kahvaltı"}
+    ],
+    "questions": [
+      {"question": "How old is Deniz?", "options": ["Five", "Ten", "Fifteen"], "answer": 1},
+      {"question": "What is Deniz's mother's job?", "options": ["She is a doctor", "She is a teacher", "She is a student"], "answer": 0},
+      {"question": "What does the family do on Sunday?", "options": ["They play football", "They go to the hospital", "They eat breakfast together"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a1-my-room",
+    "title": "My Room",
+    "turkish_title": "Odam",
+    "level": "A1",
+    "category": "Ev",
+    "content": "This is my room. It is not very big, but I like it. The walls are blue and the door is white.\n\nThere is a bed next to the window. There is a desk and a chair near the bed. I do my homework at the desk. On the desk there is a lamp, a computer and three books.\n\nThere is a small table in the corner. My plant is on the table. It is green and it needs water every week.\n\nIn the morning the sun comes in through the window. My room is warm and happy.",
+    "turkish_summary": "Anlatıcının odası büyük değil ama onu seviyor. Duvarlar mavi, kapı beyaz. Pencerenin yanında bir yatak, yatağın yakınında bir masa ve sandalye var. Köşedeki küçük masada bir bitki duruyor.",
+    "key_words": [
+      {"word": "wall", "translation": "duvar"},
+      {"word": "window", "translation": "pencere"},
+      {"word": "desk", "translation": "çalışma masası"},
+      {"word": "corner", "translation": "köşe"},
+      {"word": "plant", "translation": "bitki"}
+    ],
+    "questions": [
+      {"question": "What color are the walls?", "options": ["White", "Green", "Blue"], "answer": 2},
+      {"question": "Where does the writer do homework?", "options": ["At the desk", "On the bed", "In the kitchen"], "answer": 0},
+      {"question": "What does the plant need every week?", "options": ["Sun", "Water", "A new table"], "answer": 1}
+    ]
+  },
+  {
+    "id": "a1-my-cat",
+    "title": "My Cat Pamuk",
+    "turkish_title": "Kedim Pamuk",
+    "level": "A1",
+    "category": "Hayvanlar",
+    "content": "I have a cat. Her name is Pamuk. She is white and she has big green eyes. She is three years old.\n\nPamuk sleeps a lot. She sleeps on my bed, on the sofa and sometimes in a box. In the morning she wakes me up. She wants her food!\n\nPamuk eats fish and drinks milk. She likes to play with a small ball. She runs after it in the garden. She does not like dogs and she does not like rain.\n\nIn the evening she sits with me and I read a book. She is my best friend.",
+    "turkish_summary": "Anlatıcının Pamuk adında beyaz, yeşil gözlü bir kedisi var. Pamuk çok uyuyor, sabahları yemek için sahibini uyandırıyor. Balık yiyor, küçük bir topla oynamayı seviyor; köpekleri ve yağmuru sevmiyor.",
+    "key_words": [
+      {"word": "cat", "translation": "kedi"},
+      {"word": "sleep", "translation": "uyumak"},
+      {"word": "wake", "translation": "uyanmak, uyandırmak"},
+      {"word": "garden", "translation": "bahçe"},
+      {"word": "evening", "translation": "akşam"}
+    ],
+    "questions": [
+      {"question": "What color is Pamuk?", "options": ["Black", "White", "Brown"], "answer": 1},
+      {"question": "What does Pamuk play with?", "options": ["A small ball", "A book", "A dog"], "answer": 0},
+      {"question": "What does Pamuk not like?", "options": ["Fish", "Milk", "Rain"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a1-at-the-market",
+    "title": "At the Market",
+    "turkish_title": "Pazarda",
+    "level": "A1",
+    "category": "Alışveriş",
+    "content": "Every Saturday I go to the market with my grandmother. The market is near our house. It opens early in the morning.\n\nThere are many people at the market. They buy fruit, vegetables, bread and cheese. The fruit is fresh and cheap. My grandmother buys apples, tomatoes and potatoes. I carry the bags.\n\nThe man at the fruit table is very friendly. He always says, 'Good morning! How are you today?' Sometimes he gives me an orange.\n\nAfter the market we go home and my grandmother cooks lunch. I help her in the kitchen.",
+    "turkish_summary": "Anlatıcı her cumartesi büyükannesiyle evlerinin yakınındaki pazara gidiyor. Büyükannesi elma, domates ve patates alıyor, anlatıcı çantaları taşıyor. Meyve satan adam çok cana yakın. Pazardan sonra birlikte öğle yemeği hazırlıyorlar.",
+    "key_words": [
+      {"word": "market", "translation": "pazar"},
+      {"word": "vegetable", "translation": "sebze"},
+      {"word": "fresh", "translation": "taze"},
+      {"word": "carry", "translation": "taşımak"},
+      {"word": "friendly", "translation": "cana yakın"}
+    ],
+    "questions": [
+      {"question": "When does the writer go to the market?", "options": ["Every Sunday", "Every Saturday", "Every evening"], "answer": 1},
+      {"question": "What does the writer carry?", "options": ["The bags", "The cheese", "The table"], "answer": 0},
+      {"question": "What does the man sometimes give the writer?", "options": ["An apple", "A potato", "An orange"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a1-four-seasons",
+    "title": "Four Seasons",
+    "turkish_title": "Dört Mevsim",
+    "level": "A1",
+    "category": "Doğa",
+    "content": "In my country there are four seasons: spring, summer, autumn and winter.\n\nIn spring the weather is warm. There are flowers in the park and the trees are green. I like to walk in spring.\n\nSummer is hot and sunny. Schools are closed. Many families go to the beach. We swim in the sea and eat ice cream.\n\nIn autumn the leaves are yellow and brown. It is often windy and it rains a lot. I wear my coat.\n\nWinter is cold. Sometimes it snows. We stay at home, drink hot milk and watch films. My favorite season is summer. What is your favorite season?",
+    "turkish_summary": "Metin dört mevsimi anlatıyor: ilkbaharda hava ılık ve parklar çiçekli, yaz sıcak ve okullar kapalı, sonbaharda yapraklar sararıyor ve sık yağmur yağıyor, kış ise soğuk ve bazen karlı. Anlatıcının en sevdiği mevsim yaz.",
+    "key_words": [
+      {"word": "season", "translation": "mevsim"},
+      {"word": "weather", "translation": "hava durumu"},
+      {"word": "beach", "translation": "plaj"},
+      {"word": "leaf", "translation": "yaprak"},
+      {"word": "favorite", "translation": "en sevilen"}
+    ],
+    "questions": [
+      {"question": "What is the weather like in spring?", "options": ["Cold", "Warm", "Very hot"], "answer": 1},
+      {"question": "What color are the leaves in autumn?", "options": ["Green and blue", "White", "Yellow and brown"], "answer": 2},
+      {"question": "What is the writer's favorite season?", "options": ["Summer", "Winter", "Autumn"], "answer": 0}
+    ]
+  },
+  {
+    "id": "a1-a-day-at-school",
+    "title": "A Day at School",
+    "turkish_title": "Okulda Bir Gün",
+    "level": "A1",
+    "category": "Okul",
+    "content": "My name is Emre. I am a student. I get up at seven o'clock and I eat breakfast. Then I take the bus to school.\n\nSchool starts at half past eight. My first lesson is math. I like math, but it is difficult. After that we have English. Our English teacher is from London. She speaks slowly and we understand her.\n\nAt twelve o'clock we have lunch. I eat with my friends and we play in the school garden.\n\nIn the afternoon we have art and music. School finishes at three o'clock. I go home, do my homework and play games.",
+    "turkish_summary": "Emre saat yedide kalkıyor, kahvaltı yapıp otobüsle okula gidiyor. İlk dersi matematik, ardından Londralı öğretmenleriyle İngilizce dersi var. Öğle yemeğinden sonra resim ve müzik derslerine giriyor, okul saat üçte bitiyor.",
+    "key_words": [
+      {"word": "student", "translation": "öğrenci"},
+      {"word": "lesson", "translation": "ders"},
+      {"word": "difficult", "translation": "zor"},
+      {"word": "understand", "translation": "anlamak"},
+      {"word": "homework", "translation": "ödev"}
+    ],
+    "questions": [
+      {"question": "How does Emre go to school?", "options": ["By car", "By bus", "On foot"], "answer": 1},
+      {"question": "What is Emre's first lesson?", "options": ["Math", "Music", "English"], "answer": 0},
+      {"question": "When does school finish?", "options": ["At twelve o'clock", "At half past eight", "At three o'clock"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a2-weekend-by-the-sea",
+    "title": "A Weekend by the Sea",
+    "turkish_title": "Deniz Kenarında Bir Hafta Sonu",
+    "level": "A2",
+    "category": "Seyahat",
+    "content": "Last weekend my friends and I went to a small town by the sea. We left early on Saturday morning and the journey took four hours by train.\n\nThe town was quiet and beautiful. The houses were white and the streets were narrow. We stayed in a cheap hotel near the beach. Our room had a balcony, and from there we could see the boats.\n\nOn Saturday afternoon we swam and played volleyball on the sand. In the evening we ate fish at a restaurant by the harbor. The food was delicious, but the waiter was very slow!\n\nOn Sunday it rained, so we visited a small museum about the history of the town. Then we bought some presents for our families and took the train home. We were tired, but we had a wonderful time. We want to go back next summer.",
+    "turkish_summary": "Anlatıcı ve arkadaşları geçen hafta sonu trenle deniz kenarındaki küçük bir kasabaya gitti. Cumartesi yüzüp plaj voleybolu oynadılar, akşam limanda balık yediler. Pazar günü yağmur yağdığı için kasabanın tarihini anlatan bir müzeyi gezdiler.",
+    "key_words": [
+      {"word": "journey", "translation": "yolculuk"},
+      {"word": "narrow", "translation": "dar"},
+      {"word": "balcony", "translation": "balkon"},
+      {"word": "harbor", "translation": "liman"},
+      {"word": "delicious", "translation": "lezzetli"}
+    ],
+    "questions": [
+      {"question": "How did they travel to the town?", "options": ["By bus", "By train", "By plane"], "answer": 1},
+      {"question": "What did they do on Sunday?", "options": ["They visited a museum", "They swam all day", "They played volleyball"], "answer": 0},
+      {"question": "What was the problem at the restaurant?", "options": ["The food was cold", "It was expensive", "The waiter was slow"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a2-first-day-at-work",
+    "title": "Ayşe's First Day at Work",
+    "turkish_title": "Ayşe'nin İşteki İlk Günü",
+    "level": "A2",
+    "category": "İş Hayatı",
+    "content": "Ayşe finished university last year. Last Monday she started her first job at a travel company in Izmir.\n\nShe was very nervous in the morning. She woke up at six, but she could not eat her breakfast. She put on her new jacket and took the bus to the office.\n\nHer manager, Mr. Kaya, met her at the door. He showed her the office and introduced her to the other workers. Everybody was friendly. A woman called Selin explained the computer system to her and helped her with her first emails.\n\nAt lunch Ayşe and Selin went to a cafe near the office. They talked about their hobbies and discovered that they both love dancing.\n\nIn the afternoon Ayşe answered phone calls from customers. She made a small mistake, but Mr. Kaya was kind about it. When she went home that evening, she felt tired but happy.",
+    "turkish_summary": "Ayşe geçen pazartesi İzmir'deki bir seyahat şirketinde ilk işine başladı. Sabah çok gergindi, ama müdürü ve iş arkadaşları cana yakındı. Selin ona bilgisayar sistemini anlattı, öğlen birlikte yemek yediler. Ayşe günün sonunda yorgun ama mutluydu.",
+    "key_words": [
+      {"word": "nervous", "translation": "gergin, heyecanlı"},
+      {"word": "manager", "translation": "müdür, yönetici"},
+      {"word": "introduce", "translation": "tanıştırmak"},
+      {"word": "explain", "translation": "açıklamak"},
+      {"word": "customer", "translation": "müşteri"}
+    ],
+    "questions": [
+      {"question": "Why could Ayşe not eat breakfast?", "options": ["She was late", "She was nervous", "She was ill"], "answer": 1},
+      {"question": "Who explained the computer system?", "options": ["Mr. Kaya", "A customer", "Selin"], "answer": 2},
+      {"question": "What do Ayşe and Selin both love?", "options": ["Dancing", "Cooking", "Travelling"], "answer": 0}
+    ]
+  },
+  {
+    "id": "a2-the-lost-phone",
+    "title": "The Lost Phone",
+    "turkish_title": "Kayıp Telefon",
+    "level": "A2",
+    "category": "Hikâye",
+    "content": "On Tuesday evening Can took the metro home after work. He was very tired and he almost fell asleep on the train. When he got off at his station, he put his hand in his pocket. His phone was not there!\n\nCan was worried. All his photos, his messages and his bank information were on that phone. He ran back to the platform, but the train was already gone.\n\nHe went to the station office and spoke to a woman at the desk. She was very helpful. She wrote down his name and the color of his phone, and she called the next station.\n\nTwenty minutes later the phone in the office rang. A young student found Can's phone on the seat and gave it to the staff at the next station. Can took a taxi there and got his phone back.\n\nHe wanted to thank the student, but she was already gone. Now Can always checks his pockets before he leaves the train.",
+    "turkish_summary": "Can işten dönerken metroda telefonunu kaybetti. İstasyon ofisindeki görevli bir sonraki istasyonu aradı. Genç bir öğrenci telefonu koltukta bulup görevlilere teslim etmişti. Can telefonunu geri aldı ve artık trenden inmeden önce ceplerini kontrol ediyor.",
+    "key_words": [
+      {"word": "pocket", "translation": "cep"},
+      {"word": "worried", "translation": "endişeli"},
+      {"word": "platform", "translation": "peron"},
+      {"word": "helpful", "translation": "yardımsever"},
+      {"word": "staff", "translation": "personel, görevliler"}
+    ],
+    "questions": [
+      {"question": "Where did Can lose his phone?", "options": ["On the train", "In a taxi", "At his office"], "answer": 0},
+      {"question": "Who found the phone?", "options": ["The woman at the desk", "A taxi driver", "A young student"], "answer": 2},
+      {"question": "What does Can do now?", "options": ["He never takes the metro", "He checks his pockets before he leaves the train", "He has two phones"], "answer": 1}
+    ]
+  },
+  {
+    "id": "a2-cooking-for-friends",
+    "title": "Cooking for Friends",
+    "turkish_title": "Arkadaşlar İçin Yemek Yapmak",
+    "level": "A2",
+    "category": "Yemek",
+    "content": "Last month Mert invited six friends to his flat for dinner. He did not cook very often, so he wanted to try something easy. He decided to make pasta with tomato sauce and a big salad.\n\nOn Friday afternoon he went to the supermarket and bought everything he needed: pasta, tomatoes, onions, garlic, cheese and fresh vegetables. He also bought a chocolate cake for dessert because he did not have time to bake one.\n\nAt home he followed a recipe on the internet. First he cut the onions and the garlic. Then he cooked them in olive oil and added the tomatoes. The kitchen smelled wonderful.\n\nUnfortunately, he forgot about the pasta and cooked it for too long. It was very soft! But his friends did not mind. They laughed, ate everything and asked for more salad. At the end of the evening they all helped him wash the dishes.",
+    "turkish_summary": "Mert altı arkadaşını akşam yemeğine davet etti ve kolay bir yemek olarak domates soslu makarna ile salata yapmaya karar verdi. İnternetteki bir tarifi izledi ama makarnayı fazla pişirdi. Arkadaşları buna aldırmadı, her şeyi yediler ve bulaşıkları yıkamasına yardım ettiler.",
+    "key_words": [
+      {"word": "invite", "translation": "davet etmek"},
+      {"word": "recipe", "translation": "yemek tarifi"},
+      {"word": "garlic", "translation": "sarımsak"},
+      {"word": "dessert", "translation": "tatlı"},
+      {"word": "unfortunately", "translation": "ne yazık ki"}
+    ],
+    "questions": [
+      {"question": "Why did Mert choose an easy meal?", "options": ["He did not cook very often", "His friends were vegetarian", "He had no money"], "answer": 0},
+      {"question": "What went wrong?", "options": ["He burned the cake", "He cooked the pasta for too long", "He forgot the salad"], "answer": 1},
+      {"question": "What did his friends do at the end of the evening?", "options": ["They went to a restaurant", "They baked a cake", "They helped him wash the dishes"], "answer": 2}
+    ]
+  },
+  {
+    "id": "a2-learning-to-swim",
+    "title": "Learning to Swim at Forty",
+    "turkish_title": "Kırk Yaşında Yüzmeyi Öğrenmek",
+    "level": "A2",
+    "category": "Spor",
+    "content": "When Hülya was a child, she lived in a city in the middle of the country. There was no sea and there was no swimming pool near her home, so she never learned to swim.\n\nFor many years she felt a little embarrassed about it. On holiday her children played in the water and she sat on the beach and watched them.\n\nLast year, when she was forty, she decided to change this. She joined a class for adults at the sports center. On the first day she was afraid to put her face in the water. The teacher was patient. He told her to breathe slowly and to relax.\n\nShe practiced twice a week. After two months she could swim one length of the pool. After six months she could swim for thirty minutes without stopping.\n\nThis summer Hülya swam in the sea with her children for the first time. 'It is never too late to learn something new,' she says.",
+    "turkish_summary": "Hülya çocukken deniz ve havuzdan uzak bir şehirde yaşadığı için yüzmeyi öğrenmedi. Kırk yaşında yetişkinler için bir yüzme kursuna yazıldı. Sabırlı öğretmeni sayesinde altı ayda otuz dakika durmadan yüzebilir hâle geldi. Bu yaz ilk kez çocuklarıyla denizde yüzdü.",
+    "key_words": [
+      {"word": "embarrassed", "translation": "utanmış, mahcup"},
+      {"word": "adult", "translation": "yetişkin"},
+      {"word": "patient", "translation": "sabırlı"},
+      {"word": "breathe", "translation": "nefes almak"},
+      {"word": "practice", "translation": "pratik yapmak, çalışmak"}
+    ],
+    "questions": [
+      {"question": "Why did Hülya not learn to swim as a child?", "options": ["She was afraid of water", "There was no sea or pool near her home", "Her parents did not let her"], "answer": 1},
+      {"question": "How often did she practice?", "options": ["Every day", "Once a month", "Twice a week"], "answer": 2},
+      {"question": "What did she do this summer?", "options": ["She swam in the sea with her children", "She became a swimming teacher", "She stopped swimming"], "answer": 0}
+    ]
+  },
+  {
+    "id": "a2-city-or-village",
+    "title": "City or Village?",
+    "turkish_title": "Şehir mi, Köy mü?",
+    "level": "A2",
+    "category": "Toplum",
+    "content": "Two years ago Burak and his wife Elif moved from Istanbul to a small village near the mountains. Many of their friends were surprised. 'Why do you want to leave the city?' they asked.\n\nIn Istanbul, Burak spent two hours in traffic every day. Their flat was small and expensive, and they rarely saw the sky because of the tall buildings. They were often stressed and they did not have time for their hobbies.\n\nNow life is very different. Burak works from home for an online company, and Elif teaches at the village school. They have a garden where they grow their own vegetables. In the evenings they go for long walks and they can see the stars.\n\nOf course, village life is not perfect. The nearest hospital is forty minutes away by car, the internet is sometimes slow, and there is no cinema. In winter it can be lonely. But Burak and Elif say they are happier and healthier than before. 'We miss our friends,' says Elif, 'but we do not miss the noise.'",
+    "turkish_summary": "Burak ve Elif iki yıl önce İstanbul'dan dağların yakınındaki bir köye taşındı. Şehirde trafik, pahalı ev ve stres yüzünden mutsuzdular. Köyde kendi sebzelerini yetiştiriyor ve yürüyüş yapıyorlar. Hastanenin uzak olması, yavaş internet ve kışın yalnızlık gibi zorluklara rağmen daha mutlu olduklarını söylüyorlar.",
+    "key_words": [
+      {"word": "village", "translation": "köy"},
+      {"word": "traffic", "translation": "trafik"},
+      {"word": "rarely", "translation": "nadiren"},
+      {"word": "lonely", "translation": "yalnız, kimsesiz"},
+      {"word": "noise", "translation": "gürültü"}
+    ],
+    "questions": [
+      {"question": "How much time did Burak spend in traffic in Istanbul?", "options": ["Forty minutes", "Two hours every day", "Two hours every week"], "answer": 1},
+      {"question": "What is one problem with village life?", "options": ["The hospital is far away", "There is too much traffic", "Their house is too small"], "answer": 0},
+      {"question": "What does Elif not miss?", "options": ["Her friends", "The cinema", "The noise"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b1-morning-walks",
+    "title": "Why a Morning Walk Is Worth It",
+    "turkish_title": "Sabah Yürüyüşü Neden Değer?",
+    "level": "B1",
+    "category": "Sağlık",
+    "content": "Many people say they do not have time for exercise. Their days are full of work, travel and family duties, and the gym feels like one more thing on a long list. But there is one simple habit that almost anyone can start tomorrow: a short walk in the morning.\n\nWalking does not require special equipment or a membership. All you need is a pair of comfortable shoes. Doctors generally agree that regular walking is good for the heart and can help people control their weight. It also gives your body a gentle start to the day, especially if you spend many hours sitting at a desk.\n\nThe benefits are not only physical. Morning light helps your body understand that the day has started, and many people find that they sleep better at night when they get some daylight early. A quiet walk can also be a good time to think, plan your day or simply enjoy the sounds of a city that is just waking up.\n\nThe secret is to start small. Ten or fifteen minutes is enough at the beginning. Walking with a friend or a neighbor can make it easier to continue on days when you feel lazy. After a few weeks, many people discover that the walk is no longer a duty. It has become their favorite part of the day.",
+    "turkish_summary": "Spor için vakti olmadığını düşünenler için sabah yürüyüşü kolay bir alışkanlıktır: özel ekipman veya üyelik gerektirmez. Düzenli yürüyüş kalp sağlığına ve kilo kontrolüne yardımcı olur, sabah ışığı da uykuyu düzenleyebilir. Metin, on beş dakikayla küçük başlamayı ve bir arkadaşla yürümeyi öneriyor.",
+    "key_words": [
+      {"word": "habit", "translation": "alışkanlık"},
+      {"word": "equipment", "translation": "ekipman, donanım"},
+      {"word": "regular", "translation": "düzenli"},
+      {"word": "benefit", "translation": "fayda, yarar"},
+      {"word": "duty", "translation": "görev, yükümlülük"}
+    ],
+    "questions": [
+      {"question": "What do you need to start walking, according to the text?", "options": ["A gym membership", "Comfortable shoes", "A personal trainer"], "answer": 1},
+      {"question": "How can morning light help you?", "options": ["It can help you sleep better at night", "It makes you walk faster", "It helps you lose weight in one week"], "answer": 0},
+      {"question": "What does the writer advise at the beginning?", "options": ["Walking for two hours", "Walking only at night", "Starting with ten or fifteen minutes"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b1-coffee-around-the-world",
+    "title": "Coffee Around the World",
+    "turkish_title": "Dünyada Kahve",
+    "level": "B1",
+    "category": "Kültür",
+    "content": "For millions of people, the day does not really begin until they have had a cup of coffee. But the way people drink it, and what it means to them, changes a lot from one country to another.\n\nIn Italy, coffee is often a quick experience. Many people stand at the counter of a bar, drink a small espresso in a few minutes and then continue on their way to work. Ordering a large milky coffee after lunch can make you look like a tourist.\n\nIn Turkey, coffee is slow and social. Turkish coffee is prepared in a small pot and served in tiny cups, usually with a glass of water and sometimes with a piece of Turkish delight. It is a drink for conversation, and a guest is often offered coffee as a sign of hospitality. Some people even turn the cup over at the end and try to read the future in the coffee grounds, mostly for fun.\n\nIn Sweden, people talk about 'fika'. It is a break in the day when friends or colleagues stop working, drink coffee together and often eat something sweet, such as a cinnamon bun. Many offices plan fika into the working day.\n\nThese traditions are very different, but they share one idea. Coffee is rarely just a drink. It is a reason to stop, to meet and to talk.",
+    "turkish_summary": "Kahve içme biçimi ülkeden ülkeye değişir. İtalya'da tezgâhta hızlıca espresso içilir, Türkiye'de kahve sohbet ve misafirperverlik demektir, İsveç'te ise 'fika' adı verilen kahve ve tatlı molası iş gününün parçasıdır. Hepsinin ortak noktası kahvenin bir araya gelmek için bir bahane olmasıdır.",
+    "key_words": [
+      {"word": "counter", "translation": "tezgâh"},
+      {"word": "social", "translation": "sosyal"},
+      {"word": "guest", "translation": "misafir"},
+      {"word": "hospitality", "translation": "misafirperverlik"},
+      {"word": "colleague", "translation": "iş arkadaşı"}
+    ],
+    "questions": [
+      {"question": "How do many people drink coffee in Italy?", "options": ["Slowly at home", "Quickly at the counter of a bar", "Only after dinner"], "answer": 1},
+      {"question": "What is often served with Turkish coffee?", "options": ["A glass of water", "A cinnamon bun", "A glass of milk"], "answer": 0},
+      {"question": "What is 'fika'?", "options": ["A type of coffee cup", "A Swedish coffee bean", "A coffee break with friends or colleagues"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b1-online-shopping",
+    "title": "The Good and Bad Sides of Online Shopping",
+    "turkish_title": "İnternetten Alışverişin İyi ve Kötü Yanları",
+    "level": "B1",
+    "category": "Teknoloji",
+    "content": "Twenty years ago, buying a new pair of shoes usually meant going to a shop, trying them on and carrying them home. Today, millions of people order shoes, food, books and even furniture with a few clicks on their phones.\n\nThe advantages are clear. Online shopping saves time, especially for people who live far from big shopping centers or who work long hours. It is easy to compare prices on different websites and to read reviews from other customers before you decide. For people who have difficulty walking or who care for small children, home delivery can make daily life much easier.\n\nHowever, there are also disadvantages. You cannot touch a product or try it on, so clothes often arrive in the wrong size and have to be sent back. Because buying is so easy, some people spend more money than they planned. Every small order also needs packaging and transport, which is not good for the environment. And when people stop visiting local shops, some of those shops have to close, and the streets of a town can become empty.\n\nSo what is the answer? Perhaps the best approach is a balance. We can use online shopping when it really helps us, but still support the small shops in our neighborhood, where we can talk to real people and see what we are buying.",
+    "turkish_summary": "İnternetten alışveriş zaman kazandırır, fiyat karşılaştırmayı kolaylaştırır ve hareket etmekte zorlananlar için büyük kolaylık sağlar. Öte yandan ürünler denenemez, fazla harcamaya yol açabilir, paketleme ve taşıma çevreye zarar verir ve yerel dükkânların kapanmasına neden olabilir. Yazar dengeli bir yaklaşım öneriyor.",
+    "key_words": [
+      {"word": "advantage", "translation": "avantaj"},
+      {"word": "compare", "translation": "karşılaştırmak"},
+      {"word": "review", "translation": "değerlendirme, yorum"},
+      {"word": "delivery", "translation": "teslimat"},
+      {"word": "environment", "translation": "çevre"}
+    ],
+    "questions": [
+      {"question": "Why do clothes bought online often go back?", "options": ["They are too expensive", "They arrive in the wrong size", "They arrive late"], "answer": 1},
+      {"question": "How can online shopping affect towns?", "options": ["Local shops may close", "More people visit the streets", "Prices in shops go down"], "answer": 0},
+      {"question": "What does the writer suggest?", "options": ["Stopping online shopping completely", "Only buying furniture online", "Finding a balance and supporting local shops"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b1-a-summer-as-a-volunteer",
+    "title": "A Summer as a Volunteer",
+    "turkish_title": "Gönüllü Geçen Bir Yaz",
+    "level": "B1",
+    "category": "Toplum",
+    "content": "Last summer, after my second year at university, I did not want to spend three months on my phone at home. A friend told me about a project that needed volunteers to help clean beaches and protect sea turtles on the south coast, so I decided to apply.\n\nThe work was harder than I expected. We started at five in the morning, before the beach became too hot. Our job was to walk along the sand and look for the tracks that mother turtles leave when they come out of the sea to lay their eggs. When we found a nest, we put a small metal cage around it to protect it from people and animals. In the afternoons we collected plastic from the beach and talked to tourists about why they should not leave their umbrellas or rubbish near the nests.\n\nNot every day was exciting. Some mornings we walked for hours and found nothing. The food at the camp was simple and there was no air conditioning. But I met people from eight different countries, and my English improved more in three months than in three years of lessons.\n\nThe best moment came at the end of August, when we watched dozens of baby turtles leave their nest and run towards the sea in the moonlight. I will never forget it. If you have a free summer, I strongly recommend volunteering. You will learn more than you expect.",
+    "turkish_summary": "Anlatıcı üniversite tatilinde güney sahilinde deniz kaplumbağalarını koruyan bir gönüllülük projesine katıldı. Sabah erkenden yuvaları arayıp koruma kafesleri kurdular, öğleden sonra plastik topladılar ve turistleri bilgilendirdiler. İş zordu ama farklı ülkelerden insanlarla tanıştı, İngilizcesi gelişti ve yavru kaplumbağaların denize koşuşunu izledi.",
+    "key_words": [
+      {"word": "volunteer", "translation": "gönüllü"},
+      {"word": "protect", "translation": "korumak"},
+      {"word": "nest", "translation": "yuva"},
+      {"word": "rubbish", "translation": "çöp"},
+      {"word": "recommend", "translation": "tavsiye etmek"}
+    ],
+    "questions": [
+      {"question": "Why did the volunteers start work at five in the morning?", "options": ["Because the beach became too hot later", "Because the turtles only come at five", "Because the tourists asked them to"], "answer": 0},
+      {"question": "What did they put around each nest?", "options": ["A plastic bag", "An umbrella", "A small metal cage"], "answer": 2},
+      {"question": "What does the writer say about their English?", "options": ["It did not change", "It improved a lot in three months", "It became worse"], "answer": 1}
+    ]
+  },
+  {
+    "id": "b1-afraid-of-speaking",
+    "title": "How I Stopped Being Afraid of Speaking English",
+    "turkish_title": "İngilizce Konuşma Korkumu Nasıl Yendim?",
+    "level": "B1",
+    "category": "Dil Öğrenme",
+    "content": "I studied English at school for eight years. I knew a lot of grammar rules and I could read simple books, but when someone spoke to me in English, my mind went completely empty. I was so afraid of making mistakes that I preferred to say nothing at all.\n\nThings started to change when I joined an online conversation group. The first meeting was terrible. I spoke for less than a minute and my face was red the whole time. But I noticed something important: the other learners made mistakes too, and nobody laughed. The teacher only corrected the mistakes that made the meaning unclear.\n\nI made a few decisions. First, I stopped trying to translate every sentence from Turkish in my head. Instead, I used simple words and short sentences. Second, I started talking to myself in English while I was cooking or walking, describing what I was doing. It felt strange, but it helped me find words faster. Third, I recorded myself once a week and listened to my pronunciation. It was uncomfortable at first, but I could hear my progress.\n\nAfter six months, I am not perfect, and I still make plenty of mistakes. The difference is that now I am not afraid of them. A mistake is not a failure; it is information. If you are a silent learner like I was, my advice is simple: speak a little every day, and be kind to yourself.",
+    "turkish_summary": "Anlatıcı yıllarca dilbilgisi çalışmasına rağmen hata yapma korkusuyla İngilizce konuşamıyordu. Çevrim içi bir sohbet grubuna katılınca herkesin hata yaptığını fark etti. Kafasında çeviri yapmayı bıraktı, kendi kendine İngilizce konuştu ve sesini kaydetti. Altı ay sonra hatalarından korkmuyor ve her gün biraz konuşmayı öneriyor.",
+    "key_words": [
+      {"word": "grammar", "translation": "dil bilgisi"},
+      {"word": "mistake", "translation": "hata"},
+      {"word": "translate", "translation": "çevirmek"},
+      {"word": "pronunciation", "translation": "telaffuz"},
+      {"word": "progress", "translation": "ilerleme"}
+    ],
+    "questions": [
+      {"question": "What was the writer's main problem?", "options": ["They did not know any grammar", "They were afraid of making mistakes", "They had no time to study"], "answer": 1},
+      {"question": "What did the teacher in the group correct?", "options": ["Every small mistake", "Only pronunciation", "Only mistakes that made the meaning unclear"], "answer": 2},
+      {"question": "How does the writer see mistakes now?", "options": ["As information", "As a failure", "As something to hide"], "answer": 0}
+    ]
+  },
+  {
+    "id": "b1-sleep-and-the-brain",
+    "title": "Why Your Brain Needs Sleep",
+    "turkish_title": "Beyniniz Neden Uykuya İhtiyaç Duyar?",
+    "level": "B1",
+    "category": "Bilim",
+    "content": "When we are busy, sleep is often the first thing we give up. We stay up late to finish work, watch one more episode of a series or check our phones in bed. But scientists who study sleep say that this is a bad exchange, because the brain is very active while we sleep.\n\nOne important job of sleep is to help us remember. During the day we collect a huge amount of information. At night the brain seems to sort it, keeping what is useful and connecting new information with what we already know. This is why students who sleep well after studying often remember more than students who stay awake all night before an exam.\n\nSleep also affects our mood. After a bad night, small problems can feel much bigger, and we become annoyed more easily. Many people also find it harder to concentrate and to make good decisions when they are tired.\n\nSo how can we sleep better? Experts often give similar advice. Try to go to bed and get up at about the same time every day, even at the weekend. Avoid coffee in the late afternoon and evening. Keep your bedroom dark, quiet and cool. And put your phone away some time before you go to bed, because bright screens and endless messages keep the mind awake.\n\nSleep is not wasted time. It is one of the best things you can do for your brain.",
+    "turkish_summary": "Uyku sırasında beyin çok aktiftir: gün içinde öğrendiklerimizi düzenler ve kalıcı hâle getirir. Uykusuzluk ruh halimizi, dikkatimizi ve karar verme becerimizi olumsuz etkiler. Uzmanlar her gün aynı saatte yatmayı, akşam kahveden kaçınmayı, odayı karanlık ve serin tutmayı ve yatmadan önce telefonu bırakmayı öneriyor.",
+    "key_words": [
+      {"word": "episode", "translation": "bölüm"},
+      {"word": "exchange", "translation": "takas, değiş tokuş"},
+      {"word": "mood", "translation": "ruh hâli"},
+      {"word": "concentrate", "translation": "konsantre olmak"},
+      {"word": "avoid", "translation": "kaçınmak"}
+    ],
+    "questions": [
+      {"question": "What does the brain do with information at night?", "options": ["It deletes all of it", "It sorts it and connects it with what we know", "It stops working"], "answer": 1},
+      {"question": "What can happen after a bad night?", "options": ["Small problems can feel bigger", "We remember everything better", "We need less coffee"], "answer": 0},
+      {"question": "Which piece of advice is in the text?", "options": ["Drink coffee in the evening", "Sleep with the lights on", "Go to bed at about the same time every day"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b2-working-from-home",
+    "title": "Working from Home: Freedom or Isolation?",
+    "turkish_title": "Evden Çalışmak: Özgürlük mü, Yalnızlık mı?",
+    "level": "B2",
+    "category": "İş Hayatı",
+    "content": "Not long ago, working from home was a privilege enjoyed by a small number of freelancers and senior managers. Today, for many office workers, it is simply part of the normal working week. The change happened remarkably quickly, and companies and employees are still trying to work out what it means.\n\nFor many people, the most obvious benefit is the time saved on commuting. Hours that were once spent in traffic or on crowded trains can now be used for sleep, exercise or family. Some employees also say they are more productive at home, where there are fewer interruptions from colleagues and unnecessary meetings. Parents, in particular, often appreciate the flexibility to organise their day around school times.\n\nHowever, remote work has its drawbacks. Without a clear separation between office and home, it can be difficult to switch off, and some people find themselves answering emails late into the evening. Others miss the informal conversations that happen naturally in an office: the quick question at someone's desk, the shared joke at lunch. These moments may seem trivial, but they help build trust and allow new employees to learn by watching more experienced colleagues. For people who live alone, working from home for weeks at a time can lead to genuine loneliness.\n\nAs a result, many organisations have settled on a hybrid model, with employees spending a few days in the office and the rest at home. Whether this compromise offers the best of both worlds or the disadvantages of both will depend largely on how thoughtfully it is managed. One thing seems certain: the idea that work is a place we go to, rather than something we do, has been permanently challenged.",
+    "turkish_summary": "Evden çalışma, kısa sürede pek çok ofis çalışanı için olağan hâle geldi. Yol süresinden tasarruf, daha az kesinti ve esneklik başlıca avantajlarıdır. Ancak iş ile ev arasındaki sınırın kaybolması, ofisteki gündelik sohbetlerin eksikliği ve yalnızlık önemli dezavantajlardır. Pek çok kurum karma (hibrit) bir modele geçti.",
+    "key_words": [
+      {"word": "privilege", "translation": "ayrıcalık"},
+      {"word": "commute", "translation": "işe gidip gelmek"},
+      {"word": "productive", "translation": "verimli"},
+      {"word": "drawback", "translation": "sakınca, dezavantaj"},
+      {"word": "compromise", "translation": "uzlaşma, orta yol"}
+    ],
+    "questions": [
+      {"question": "According to the text, why are informal office conversations important?", "options": ["They make meetings shorter", "They help build trust and help new employees learn", "They reduce the need for email"], "answer": 1},
+      {"question": "What is the hybrid model?", "options": ["Spending some days in the office and some at home", "Working only at night", "Having two different jobs"], "answer": 0},
+      {"question": "What idea has been 'permanently challenged'?", "options": ["That people need exercise", "That managers should work at home", "That work is a place we go to"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b2-ai-and-future-jobs",
+    "title": "Artificial Intelligence and the Future of Work",
+    "turkish_title": "Yapay Zekâ ve İşin Geleceği",
+    "level": "B2",
+    "category": "Teknoloji",
+    "content": "Few technologies have provoked as much excitement and anxiety as artificial intelligence. Software can now write emails, summarise long reports, translate between languages and produce images in seconds. Naturally, many workers are asking the same question: will a machine take my job?\n\nThe honest answer is that nobody knows exactly. History offers some guidance, though. When earlier technologies arrived, from the printing press to the personal computer, certain jobs did disappear, but new ones also emerged that few people could have predicted. Bank machines, for example, reduced the number of routine tasks in banks, yet banks continued to employ people for advice and customer relationships.\n\nWhat seems likely is that AI will change the content of many jobs rather than eliminate them entirely. Tasks that are repetitive and follow clear rules are the easiest to automate. Tasks that require judgement, creativity, physical skill or genuine human connection are much harder. A doctor may use software to analyse scans more quickly, but patients will still want someone to explain the results and help them make difficult decisions.\n\nThis does not mean the transition will be painless. Workers whose tasks are automated may need to retrain, and not everyone will have equal access to education or time to learn. Governments and employers will face serious questions about how to share the benefits fairly.\n\nFor individuals, the most practical response may be to treat these tools as assistants rather than rivals: to learn what they do well, notice where they make mistakes, and concentrate on the skills that remain distinctly human. In a rapidly changing economy, the ability to keep learning may turn out to be the most valuable skill of all.",
+    "turkish_summary": "Yapay zekâ hem heyecan hem kaygı yaratıyor. Tarih, yeni teknolojilerin bazı işleri ortadan kaldırırken yenilerini de doğurduğunu gösteriyor. Tekrara dayalı işler kolayca otomatikleşebilirken muhakeme, yaratıcılık ve insan ilişkisi gerektiren işler daha zor değişecek. Geçiş sürecinin adil yönetilmesi gerekiyor; bireyler için en değerli beceri öğrenmeye devam etmek olabilir.",
+    "key_words": [
+      {"word": "anxiety", "translation": "kaygı"},
+      {"word": "emerge", "translation": "ortaya çıkmak"},
+      {"word": "eliminate", "translation": "ortadan kaldırmak"},
+      {"word": "judgement", "translation": "muhakeme, yargı"},
+      {"word": "transition", "translation": "geçiş"}
+    ],
+    "questions": [
+      {"question": "What does history suggest about new technologies?", "options": ["They never affect jobs", "Some jobs disappear but new ones emerge", "They always create more routine work"], "answer": 1},
+      {"question": "Which tasks are the hardest to automate, according to the text?", "options": ["Tasks that need judgement or human connection", "Tasks that follow clear rules", "Repetitive tasks"], "answer": 0},
+      {"question": "How does the writer suggest treating AI tools?", "options": ["As rivals", "As something to avoid", "As assistants"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b2-the-rise-of-solar-energy",
+    "title": "The Rise of Solar Energy",
+    "turkish_title": "Güneş Enerjisinin Yükselişi",
+    "level": "B2",
+    "category": "Çevre",
+    "content": "For most of the twentieth century, solar panels were associated with satellites and expensive experiments rather than ordinary homes. That image has changed dramatically. As manufacturing has expanded and technology has improved, the price of solar panels has fallen steeply, and in many sunny regions solar power is now among the cheapest ways to generate electricity.\n\nThe appeal is easy to understand. Once a panel has been installed, sunlight is free, and generating electricity from it produces no smoke and no greenhouse gases. Panels can be placed on the roof of a single house, on top of a factory or in vast fields covering many square kilometres. In remote villages that have never been connected to a national grid, a few panels and a battery can provide light for studying and power for charging phones.\n\nHowever, solar energy faces one obvious limitation: the sun does not shine at night, and clouds can reduce output considerably. Electricity networks therefore need ways to store energy or to balance solar power with other sources. Large batteries are becoming more common, and engineers are experimenting with other methods of storage, but this remains one of the main challenges of the transition.\n\nThere are other questions too. Producing panels requires mining and energy, and old panels must eventually be recycled responsibly. Large solar farms also need land, which can create conflict with agriculture or nature.\n\nEven so, many experts believe that solar power will play a central role in reducing the use of fossil fuels. The question is no longer whether solar energy can work, but how quickly countries can build the networks and storage systems needed to use it fully.",
+    "turkish_summary": "Güneş panelleri bir zamanlar uydular ve pahalı deneylerle anılırken, üretimin artması ve teknolojinin gelişmesiyle fiyatları büyük ölçüde düştü. Güneş enerjisi sera gazı üretmez ve uzak köylere bile elektrik götürebilir. Ancak gece ve bulutlu havada üretimin düşmesi, depolama ihtiyacı, panellerin geri dönüşümü ve arazi kullanımı gibi sorunlar çözülmeyi bekliyor.",
+    "key_words": [
+      {"word": "satellite", "translation": "uydu"},
+      {"word": "generate", "translation": "üretmek"},
+      {"word": "install", "translation": "kurmak, yerleştirmek"},
+      {"word": "limitation", "translation": "sınırlama, kısıt"},
+      {"word": "recycle", "translation": "geri dönüştürmek"}
+    ],
+    "questions": [
+      {"question": "What is described as the main limitation of solar energy?", "options": ["It produces smoke", "The sun does not shine at night", "Panels cannot be put on roofs"], "answer": 1},
+      {"question": "How can solar panels help remote villages?", "options": ["They can provide light and power without a national grid", "They make the villages bigger", "They replace agriculture"], "answer": 0},
+      {"question": "What is the main question now, according to the text?", "options": ["Whether solar energy can work at all", "Whether satellites need panels", "How quickly countries can build networks and storage"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b2-the-cost-of-cheap-clothes",
+    "title": "The Hidden Cost of Cheap Clothes",
+    "turkish_title": "Ucuz Kıyafetlerin Gizli Bedeli",
+    "level": "B2",
+    "category": "Toplum",
+    "content": "It has never been easier to buy new clothes. Many large fashion brands now release new designs every few weeks, and a T-shirt can cost less than a sandwich. This business model, often called fast fashion, has made fashionable clothing affordable for millions of people. But critics argue that the low price on the label does not reflect the true cost.\n\nThe first cost is environmental. Growing cotton requires large amounts of water, and many synthetic fabrics are made from oil. Dyeing and finishing fabrics can pollute rivers when factories do not treat their waste properly. Because cheap clothes are often worn only a few times before they are thrown away, enormous quantities end up in landfill or are shipped to other countries, where they may be burned.\n\nThe second cost is human. To keep prices low, production is frequently moved to places where wages are low and labour laws are weakly enforced. Investigations have repeatedly found workers facing long hours, unsafe buildings and pay that barely covers basic needs.\n\nWhat can consumers do? Boycotting cheap clothing entirely is not realistic for everyone, especially for families on tight budgets. However, there are practical steps. Buying fewer items of better quality, looking after clothes so they last longer, repairing rather than replacing, and exploring second-hand shops can all reduce demand. Some people organise clothes-swapping events with friends.\n\nUltimately, individual choices can only achieve so much. Many campaigners believe that real change will require stronger regulation and greater transparency from brands about where and how their clothes are made. Until then, it is worth asking a simple question before every purchase: will I really wear this more than a few times?",
+    "turkish_summary": "Hızlı moda, giysileri çok ucuz ve kolay ulaşılır hâle getirdi ama etiketteki fiyat gerçek bedeli yansıtmıyor. Pamuk üretimi çok su tüketiyor, boyama nehirleri kirletebiliyor, az giyilen kıyafetler çöpe gidiyor. Ayrıca düşük ücretler ve güvensiz çalışma koşulları insani bir bedel yaratıyor. Daha az ve kaliteli almak, onarmak ve ikinci el tercih etmek bu etkiyi azaltabilir.",
+    "key_words": [
+      {"word": "affordable", "translation": "uygun fiyatlı"},
+      {"word": "fabric", "translation": "kumaş"},
+      {"word": "pollute", "translation": "kirletmek"},
+      {"word": "wage", "translation": "ücret, maaş"},
+      {"word": "regulation", "translation": "düzenleme, yönetmelik"}
+    ],
+    "questions": [
+      {"question": "Why do large quantities of clothes end up in landfill?", "options": ["They are worn only a few times and then thrown away", "Factories cannot sell them", "Second-hand shops refuse them"], "answer": 0},
+      {"question": "Which of these is NOT suggested as a practical step?", "options": ["Repairing clothes", "Buying fewer items of better quality", "Buying a new T-shirt every week"], "answer": 2},
+      {"question": "What do many campaigners believe real change requires?", "options": ["Cheaper cotton", "Stronger regulation and transparency", "More fashion brands"], "answer": 1}
+    ]
+  },
+  {
+    "id": "b2-comparing-ourselves-online",
+    "title": "Comparing Ourselves Online",
+    "turkish_title": "Kendimizi İnternette Kıyaslamak",
+    "level": "B2",
+    "category": "Psikoloji",
+    "content": "Humans have always compared themselves with others. We notice who is taller, richer or more popular, and we use these comparisons to judge how well we are doing. What has changed is the scale. Social media allows us to compare ourselves not with a few neighbours, but with hundreds or thousands of people, many of whom we have never met.\n\nThe problem is that what we see online is rarely a fair picture of real life. People tend to share their holidays, achievements and best photographs, not their arguments, debts or lonely evenings. Many images are carefully edited. When we scroll through this endless collection of highlights, it is easy to conclude that everyone else is happier, more attractive and more successful than we are.\n\nResearchers have linked heavy social media use with feelings of envy and lower self-esteem, particularly among teenagers, although the relationship is complex and not every user is affected in the same way. How people use these platforms seems to matter a great deal. Actively chatting with friends may have quite different effects from passively watching the lives of strangers.\n\nThere are several strategies that can help. Some people deliberately unfollow accounts that consistently make them feel inadequate, and choose to follow ones that inspire or educate them instead. Others set time limits on their apps or keep their phones out of the bedroom. It can also help simply to remind ourselves, while scrolling, that we are looking at a performance rather than the whole story.\n\nSocial media is not going to disappear, and it brings genuine benefits, from keeping in touch with distant family to discovering new ideas. The challenge is to use it in a way that leaves us feeling connected rather than constantly measured.",
+    "turkish_summary": "İnsanlar kendilerini hep başkalarıyla kıyasladı, ancak sosyal medya bunu binlerce kişiye genişletti. İnternette gördüklerimiz çoğunlukla düzenlenmiş en iyi anlardır ve herkesin bizden daha mutlu olduğu yanılgısını yaratabilir. Araştırmalar yoğun kullanımı kıskançlık ve düşük özgüvenle ilişkilendiriyor. Hesapları seçerek takip etmek ve süre sınırı koymak yardımcı olabilir.",
+    "key_words": [
+      {"word": "compare", "translation": "karşılaştırmak, kıyaslamak"},
+      {"word": "edit", "translation": "düzenlemek"},
+      {"word": "envy", "translation": "kıskançlık, gıpta"},
+      {"word": "deliberately", "translation": "kasıtlı olarak, bilerek"},
+      {"word": "inspire", "translation": "ilham vermek"}
+    ],
+    "questions": [
+      {"question": "What has changed about comparing ourselves with others?", "options": ["We no longer do it", "The scale: we now compare ourselves with many more people", "We only compare ourselves with neighbours"], "answer": 1},
+      {"question": "Why is social media 'rarely a fair picture of real life'?", "options": ["People mostly share their best moments", "Photographs are always old", "Only teenagers use it"], "answer": 0},
+      {"question": "What does the writer suggest remembering while scrolling?", "options": ["That everyone is lonely", "That we should post more", "That we are seeing a performance, not the whole story"], "answer": 2}
+    ]
+  },
+  {
+    "id": "b2-rooftop-gardens",
+    "title": "Gardens on City Rooftops",
+    "turkish_title": "Şehir Çatılarındaki Bahçeler",
+    "level": "B2",
+    "category": "Şehir & Çevre",
+    "content": "Look down on almost any large city from a tall building and you will see thousands of flat, empty roofs. In recent years, architects, city planners and ordinary residents have started to ask whether these neglected spaces could be put to better use. One increasingly popular answer is to turn them into gardens.\n\nRooftop gardens range from a few pots of herbs on an apartment block to large green roofs covered with grasses and flowers, and even commercial farms growing vegetables for local restaurants. Their supporters point to a wide range of advantages.\n\nCities tend to be considerably warmer than the surrounding countryside because concrete and asphalt absorb heat during the day and release it at night. Plants help to cool their surroundings, and a green roof can also insulate the building below, reducing the energy needed for air conditioning in summer and heating in winter. During heavy storms, soil and plants absorb rainwater, slowing the rate at which it reaches drains and helping to reduce the risk of flooding. Gardens also provide food and shelter for bees, butterflies and birds.\n\nThere are social benefits as well. Shared rooftop gardens can bring neighbours together, give children a chance to see how food grows, and offer a quiet green space in crowded neighbourhoods.\n\nNevertheless, creating a rooftop garden is not as simple as carrying some soil upstairs. Wet soil is extremely heavy, so engineers must check that the building can support the extra weight. The roof must be protected against leaks, and someone has to take responsibility for watering and maintenance. These costs mean that green roofs are easiest to include in new buildings, where they can be planned from the beginning.\n\nStill, as cities search for ways to adapt to hotter summers, the empty roofs above our heads look less like wasted space and more like an opportunity.",
+    "turkish_summary": "Şehirlerdeki boş düz çatılar giderek bahçelere dönüştürülüyor. Çatı bahçeleri şehri serinletir, binayı yalıtır, yağmur suyunu emerek sel riskini azaltır ve arılar ile kuşlara yaşam alanı sağlar; komşuları da bir araya getirir. Ancak ıslak toprağın ağırlığı, su sızıntısı ve bakım masrafları dikkatli planlama gerektirir.",
+    "key_words": [
+      {"word": "resident", "translation": "sakin, oturan"},
+      {"word": "neglect", "translation": "ihmal etmek"},
+      {"word": "absorb", "translation": "emmek"},
+      {"word": "insulate", "translation": "yalıtmak"},
+      {"word": "maintenance", "translation": "bakım"}
+    ],
+    "questions": [
+      {"question": "Why are cities usually warmer than the countryside?", "options": ["Concrete and asphalt absorb heat and release it at night", "There are more people in the countryside", "Cities have more gardens"], "answer": 0},
+      {"question": "How can green roofs reduce the risk of flooding?", "options": ["By making rain stop", "By absorbing rainwater and slowing it down", "By blocking drains"], "answer": 1},
+      {"question": "Why are green roofs easiest to include in new buildings?", "options": ["New buildings are always taller", "Old buildings have no roofs", "They can be planned from the beginning"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-how-memory-works",
+    "title": "How Memory Really Works",
+    "turkish_title": "Bellek Gerçekte Nasıl Çalışır?",
+    "level": "C1",
+    "category": "Bilim & Psikoloji",
+    "content": "It is tempting to imagine memory as a kind of video recorder, faithfully capturing events so that we can replay them later. Decades of psychological research suggest that this comparison is fundamentally misleading. Rather than retrieving a stored recording, we reconstruct our memories each time we recall them, assembling fragments of information and filling the gaps with what seems plausible.\n\nThis reconstructive process is usually efficient, but it has striking consequences. In classic experiments, participants who watched a film of a car accident and were later asked how fast the cars were going when they 'smashed' into each other gave higher estimates than those asked about cars that 'hit' each other. Some even remembered broken glass that had never appeared. A single word in a question had subtly reshaped what they believed they had seen. Such findings have had serious implications for the reliability of eyewitness testimony in courts.\n\nIf memory is so malleable, how do we retain anything reliably? The same research offers some practical lessons, particularly for learners. One of the most robust findings is the testing effect: actively trying to retrieve information strengthens it far more than simply rereading it. Closing the book and attempting to recall what you have studied may feel more difficult and less comfortable, but that very difficulty appears to be part of what makes it effective.\n\nA second lesson concerns timing. Information reviewed in several sessions spread over days or weeks tends to be retained much longer than the same amount of study crammed into a single evening. This principle, known as spaced repetition, underpins many modern language-learning applications, which schedule each word to reappear just as it is about to be forgotten.\n\nPerhaps the most humbling lesson, however, is that confidence is no guarantee of accuracy. We can feel entirely certain about a memory that is partly invented. Recognising this does not make memory less valuable, but it should make us a little more tolerant when other people remember the past differently from us.",
+    "turkish_summary": "Bellek olayları birebir kaydeden bir kamera gibi değil, her hatırlamada parçalardan yeniden kurulan bir süreç gibi çalışır. Bu nedenle bir sorudaki tek bir kelime bile hatıraları değiştirebilir ve tanık ifadeleri yanıltıcı olabilir. Araştırmalar, bilgiyi aktif olarak hatırlamaya çalışmanın ve tekrarları zamana yaymanın öğrenmeyi güçlendirdiğini gösteriyor. Ayrıca bir anıdan emin olmak onun doğru olduğu anlamına gelmez.",
+    "key_words": [
+      {"word": "retrieve", "translation": "geri getirmek, hatırlamak"},
+      {"word": "plausible", "translation": "akla yatkın, makul"},
+      {"word": "testimony", "translation": "tanıklık, ifade"},
+      {"word": "retain", "translation": "akılda tutmak, korumak"},
+      {"word": "accuracy", "translation": "doğruluk, kesinlik"}
+    ],
+    "questions": [
+      {"question": "What does the car accident experiment show?", "options": ["People remember speed perfectly", "The wording of a question can change what people remember", "Films are better than real events"], "answer": 1},
+      {"question": "What is the 'testing effect'?", "options": ["Trying to recall information strengthens it", "Tests make people forget", "Rereading is the best way to study"], "answer": 0},
+      {"question": "What is described as the 'most humbling lesson'?", "options": ["Memory always fails", "Language apps are unnecessary", "Feeling certain does not guarantee that a memory is accurate"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-stoicism-for-a-distracted-age",
+    "title": "An Ancient Philosophy for a Distracted Age",
+    "turkish_title": "Dikkati Dağınık Bir Çağ İçin Antik Bir Felsefe",
+    "level": "C1",
+    "category": "Felsefe",
+    "content": "Stoicism originated in Athens around the third century BC and later became popular among Romans, from the former slave Epictetus to the emperor Marcus Aurelius. It is perhaps surprising, then, that a philosophy developed in a world without electricity should be enjoying a revival among people whose lives are dominated by smartphones and constant notifications.\n\nAt the heart of Stoic thinking lies a deceptively simple distinction between things that are within our control and things that are not. According to Epictetus, our judgements, intentions and responses belong to the first category; our reputation, our possessions, other people's opinions and most external events belong to the second. Much of our distress, the Stoics argued, arises from treating the second category as if it were the first: from demanding that the world behave as we wish, rather than attending to how we choose to respond.\n\nIt is easy to see why this idea resonates today. A great deal of modern life is designed to capture our attention and provoke immediate reactions, whether outrage at a news headline or anxiety about a message that has not been answered. The Stoic practice of pausing to ask whether something is genuinely within our power offers a way of reclaiming some of that attention.\n\nCritics, however, warn against oversimplifying the philosophy. Popular versions sometimes present Stoicism as a technique for suppressing emotion or for simply enduring unfair situations without complaint. The classical Stoics did not advocate indifference to injustice; they regarded virtue, including justice and responsibility towards others, as the only true good. Accepting what we cannot change was meant to free our energy for what we can, not to excuse passivity.\n\nUnderstood in this fuller sense, Stoicism is less a set of comforting slogans than a demanding discipline: a continuous effort to examine our reactions, act well and keep our attention on what actually matters.",
+    "turkish_summary": "Antik Yunan'da doğup Roma'da yayılan Stoacılık, bildirimlerle dolu çağımızda yeniden ilgi görüyor. Temel fikri, kontrolümüzde olanlarla (yargılarımız, tepkilerimiz) olmayanları ayırmaktır. Eleştirmenler, felsefenin duyguları bastırmak ya da haksızlığa boyun eğmek olarak basitleştirilmemesi gerektiğini hatırlatıyor; Stoacılar adaleti ve erdemi en yüksek iyi sayıyordu.",
+    "key_words": [
+      {"word": "revival", "translation": "yeniden canlanma"},
+      {"word": "distinction", "translation": "ayrım"},
+      {"word": "distress", "translation": "sıkıntı, ıstırap"},
+      {"word": "resonate", "translation": "yankı uyandırmak, karşılık bulmak"},
+      {"word": "indifference", "translation": "kayıtsızlık"}
+    ],
+    "questions": [
+      {"question": "What is the central distinction in Stoic thinking?", "options": ["Between rich and poor", "Between what is within our control and what is not", "Between ancient and modern life"], "answer": 1},
+      {"question": "Where does much of our distress come from, according to the Stoics?", "options": ["Treating things outside our control as if we controlled them", "Having too few possessions", "Sleeping too little"], "answer": 0},
+      {"question": "What do critics say popular versions of Stoicism get wrong?", "options": ["They make it too difficult", "They ignore Marcus Aurelius", "They present it as suppressing emotion or accepting injustice"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-who-are-cities-for",
+    "title": "Who Are Cities Designed For?",
+    "turkish_title": "Şehirler Kimin İçin Tasarlanıyor?",
+    "level": "C1",
+    "category": "Şehir & Toplum",
+    "content": "Most of us move through our cities without considering the countless decisions that shaped them: how wide the pavements are, where the benches stand, how long a pedestrian crossing stays green. Yet these details reflect assumptions about who the 'typical' city user is, and people who do not match that assumption often find the city surprisingly hostile.\n\nFor much of the twentieth century, many cities were planned primarily around the private car. Wide roads and large car parks made driving convenient, but they frequently divided neighbourhoods, made walking unpleasant and left those without cars, including children, many older people and those on low incomes, at a disadvantage. In some places, motorways were built directly through established communities, with consequences that are still felt today.\n\nConsider also the rhythm of the crossing. Traffic signals are often timed for the walking speed of a healthy adult. For someone using a walking stick or pushing a pram, the green light may end before they have reached the other side. Steps without ramps exclude wheelchair users and make life difficult for parents with buggies. Poorly lit streets may be perfectly acceptable to some residents yet feel threatening to others, who may then avoid going out after dark.\n\nIn response, a growing number of planners advocate designing cities around those with the least freedom of movement, on the reasoning that a city which works for a child or an elderly person will generally work for everyone else too. This approach favours continuous pavements, frequent places to rest, safe cycling routes, accessible public transport and mixed neighbourhoods where everyday services can be reached on foot.\n\nSuch changes are not always popular. Reallocating road space from cars to pedestrians or cyclists can provoke fierce opposition, and shops sometimes fear losing customers. But cities are not fixed objects; they are continually being rebuilt. The real question is not whether they will change, but whose needs will guide that change.",
+    "turkish_summary": "Kaldırımların genişliğinden yaya geçidi süresine kadar şehirdeki pek çok ayrıntı, 'tipik' kullanıcı hakkındaki varsayımlara dayanır. Yirminci yüzyılda şehirler çoğunlukla otomobile göre planlandı; bu durum çocukları, yaşlıları, engellileri ve düşük gelirlileri dezavantajlı bıraktı. Bazı planlamacılar, hareket özgürlüğü en kısıtlı olanlara göre tasarlanan şehrin herkes için işe yarayacağını savunuyor.",
+    "key_words": [
+      {"word": "pedestrian", "translation": "yaya"},
+      {"word": "assumption", "translation": "varsayım"},
+      {"word": "hostile", "translation": "düşmanca, elverişsiz"},
+      {"word": "exclude", "translation": "dışlamak"},
+      {"word": "advocate", "translation": "savunmak"}
+    ],
+    "questions": [
+      {"question": "Who was disadvantaged when cities were planned around the car?", "options": ["Only drivers", "People without cars, such as children and many older people", "Shop owners"], "answer": 1},
+      {"question": "What problem with traffic signals does the text describe?", "options": ["The green light may be too short for slower walkers", "They are too bright", "They stop cars for too long"], "answer": 0},
+      {"question": "What is the reasoning behind designing for those with the least freedom of movement?", "options": ["It is the cheapest option", "It reduces the number of cars to zero", "A city that works for them will generally work for everyone"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-the-power-of-expectation",
+    "title": "The Curious Power of Expectation",
+    "turkish_title": "Beklentinin Merak Uyandıran Gücü",
+    "level": "C1",
+    "category": "Sağlık & Bilim",
+    "content": "In clinical trials of new medicines, some patients are given the real drug while others receive a placebo: a tablet or injection that looks identical but contains no active ingredient. The comparison is essential, because it allows researchers to separate the genuine effect of a treatment from improvements that would have happened anyway. What has fascinated scientists for decades, however, is how often patients in the placebo group report feeling better.\n\nPart of this apparent effect can be explained without invoking anything mysterious. Many conditions improve naturally over time, and people tend to join trials when their symptoms are at their worst, so some recovery is statistically likely regardless of treatment. Patients may also want to please the doctors caring for them. Yet these explanations do not appear to account for everything. Studies suggest that expectation can genuinely influence how we experience certain symptoms, particularly pain, nausea and fatigue, which are shaped not only by what is happening in the body but by how the brain interprets it.\n\nIntriguingly, the context of treatment matters too. Patients' responses can be affected by the warmth and confidence of the person treating them, the ritual of the consultation, even, in some studies, the colour or price of the pills. There is also a darker counterpart, the nocebo effect: when people are warned about possible side effects, some of them begin to experience those effects even when taking an inactive substance.\n\nThese findings raise difficult ethical questions. Deliberately deceiving patients is generally considered unacceptable, but some researchers have explored so-called open-label placebos, in which patients are told honestly that they are receiving an inactive pill. Surprisingly, a number of small studies have reported benefits even under these conditions, although larger trials are needed before firm conclusions can be drawn.\n\nNone of this means that serious illnesses can be cured by belief alone, and it would be dangerous to suggest otherwise. What it does suggest is that the relationship between mind and body is more intricate than a purely mechanical model of medicine would imply.",
+    "turkish_summary": "Klinik deneylerde etken madde içermeyen plasebo alan hastaların bir kısmı da iyileştiğini bildirir. Bunun bir bölümü doğal iyileşmeyle açıklanabilse de beklenti, özellikle ağrı ve yorgunluk gibi belirtilerin algılanmasını gerçekten etkileyebilir. Tedavinin bağlamı da önemlidir; yan etki uyarıları ise 'nosebo' etkisi yaratabilir. Bu bulgular ciddi hastalıkların inançla iyileşeceği anlamına gelmez.",
+    "key_words": [
+      {"word": "trial", "translation": "deneme, klinik çalışma"},
+      {"word": "ingredient", "translation": "bileşen, madde"},
+      {"word": "symptom", "translation": "belirti"},
+      {"word": "deceive", "translation": "aldatmak"},
+      {"word": "intricate", "translation": "karmaşık, girift"}
+    ],
+    "questions": [
+      {"question": "Why do clinical trials use a placebo group?", "options": ["To save money", "To separate a treatment's genuine effect from other improvements", "Because the real drug is dangerous"], "answer": 1},
+      {"question": "What is the nocebo effect?", "options": ["Experiencing side effects after being warned about them, even with an inactive substance", "A medicine that has no side effects", "Feeling better after a warm consultation"], "answer": 0},
+      {"question": "What does the writer say about serious illnesses?", "options": ["They can be cured by belief", "Placebos work better than medicine", "It would be dangerous to suggest belief alone can cure them"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-does-language-shape-thought",
+    "title": "Does Language Shape the Way We Think?",
+    "turkish_title": "Dil, Düşünme Biçimimizi Şekillendirir mi?",
+    "level": "C1",
+    "category": "Dil & Kültür",
+    "content": "Anyone who learns a second language eventually notices that some ideas seem easier to express in one language than another. Turkish speakers learning English, for instance, discover that English has no single equivalent for the evidential suffix that distinguishes 'he went' from 'apparently he went', while English speakers learning Turkish must suddenly decide, every time they describe a past event, whether they witnessed it themselves. Observations like these lead naturally to a provocative question: does the language we speak influence the way we think?\n\nIn its strongest form, the idea that language determines thought, so that speakers cannot conceive of what their language lacks words for, has been widely rejected. People clearly can think about concepts for which they have no single word, and new words are coined constantly to describe them. A weaker version, however, has attracted serious research: the suggestion that the habits of a language can make certain distinctions more salient and thereby nudge attention and memory in particular directions.\n\nSome of the most cited evidence concerns colour and space. Several studies have found that speakers of languages which divide the colour spectrum differently can be slightly quicker at distinguishing shades that fall into different named categories. Researchers working with communities whose languages describe location using cardinal directions such as north and south, rather than left and right, have reported that speakers remain remarkably well oriented even indoors.\n\nThese results remain debated. Effects found in laboratories are often small, and critics point out that culture, environment and language are deeply intertwined, making it hard to isolate the influence of grammar alone. Some celebrated findings have proved difficult to replicate.\n\nPerhaps the most defensible conclusion is a modest one. Language does not imprison thought, but it does provide a set of well-worn paths. For the language learner, that is an encouraging thought: acquiring a new language is not merely learning new labels for familiar things, but gaining access to some new ways of noticing the world.",
+    "turkish_summary": "Dil öğrenenler, bazı fikirlerin bir dilde daha kolay ifade edildiğini fark eder; örneğin Türkçedeki duyulan geçmiş zaman ekinin İngilizcede tek bir karşılığı yoktur. Dilin düşünceyi tamamen belirlediği görüşü kabul görmez, ancak dil alışkanlıklarının dikkati ve belleği belirli yönlere itebileceğini gösteren renk ve yön araştırmaları vardır. Bu sonuçlar tartışmalıdır; en savunulabilir sonuç, dilin düşünceye hapishane değil yol gösterici olduğudur.",
+    "key_words": [
+      {"word": "equivalent", "translation": "karşılık, eşdeğer"},
+      {"word": "provocative", "translation": "kışkırtıcı, düşündürücü"},
+      {"word": "conceive", "translation": "tasavvur etmek"},
+      {"word": "replicate", "translation": "tekrarlamak, yinelemek"},
+      {"word": "modest", "translation": "ılımlı, mütevazı"}
+    ],
+    "questions": [
+      {"question": "What does the strongest form of the idea claim?", "options": ["That language has no effect on thought", "That language determines what speakers can think", "That all languages are the same"], "answer": 1},
+      {"question": "What have studies of colour suggested?", "options": ["Speakers may distinguish shades in different named categories slightly faster", "Some people cannot see colours", "Colour words are the same in every language"], "answer": 0},
+      {"question": "Why are the results still debated?", "options": ["Nobody has studied language", "All the effects are very large", "Culture, environment and language are hard to separate"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c1-the-paradox-of-tourism",
+    "title": "The Paradox of Tourism",
+    "turkish_title": "Turizmin Çelişkisi",
+    "level": "C1",
+    "category": "Seyahat & Toplum",
+    "content": "Tourism rests on a curious paradox. Travellers are drawn to places because they seem authentic, peaceful or unspoilt, yet the very arrival of large numbers of visitors tends to erode those qualities. A quiet fishing village becomes a strip of souvenir shops; a historic square fills with crowds holding up their phones to photograph a view that is now obscured by other people photographing it.\n\nThe economic case for tourism is substantial. In many regions it provides jobs, supports local crafts and generates revenue that can fund the preservation of monuments and landscapes. For some communities, particularly in areas with few other industries, it is an essential source of income. Travel can also broaden horizons, encouraging curiosity and understanding between cultures.\n\nHowever, a number of popular destinations have begun to struggle with what is often called overtourism. Residents in some historic city centres complain that housing has become unaffordable as apartments are converted into short-term holiday rentals, driving long-standing communities out of the very neighbourhoods that attract visitors. Fragile natural sites can suffer from erosion, litter and disturbance to wildlife. Moreover, much of the money spent by tourists does not necessarily remain in the local economy, flowing instead to international companies.\n\nAuthorities have experimented with a range of responses: tourist taxes, limits on the number of cruise ships, caps on holiday rentals, timed tickets for popular attractions, and campaigns encouraging visitors to explore less famous areas or to travel outside peak season. None of these measures is a complete solution, and each involves trade-offs between protecting residents and sustaining the businesses that depend on visitors.\n\nIndividual travellers can contribute too, by staying longer rather than making brief visits, spending money with locally owned businesses, respecting local customs and considering destinations that are not already overcrowded. Ultimately, the aim is not to stop people from travelling, but to ensure that the places we love remain worth visiting, and liveable for the people who call them home.",
+    "turkish_summary": "Turizm bir çelişki barındırır: ziyaretçiler bir yere özgün ve sakin olduğu için gelir, ancak kalabalık bu nitelikleri yok eder. Turizm iş ve gelir sağlasa da 'aşırı turizm' konut fiyatlarını artırır, doğaya zarar verir ve gelir çoğu zaman yerel ekonomide kalmaz. Yetkililer turist vergileri ve kısıtlamalar deniyor; gezginler de daha uzun kalarak ve yerel işletmeleri destekleyerek katkıda bulunabilir.",
+    "key_words": [
+      {"word": "paradox", "translation": "çelişki, paradoks"},
+      {"word": "authentic", "translation": "özgün, gerçek"},
+      {"word": "erode", "translation": "aşındırmak"},
+      {"word": "revenue", "translation": "gelir"},
+      {"word": "fragile", "translation": "kırılgan, hassas"}
+    ],
+    "questions": [
+      {"question": "What is the 'paradox' of tourism?", "options": ["Tourism is always cheap", "Visitors destroy the qualities that attracted them", "Tourists never take photographs"], "answer": 1},
+      {"question": "How can short-term holiday rentals affect residents?", "options": ["Housing can become unaffordable", "They create more parks", "They reduce the number of visitors"], "answer": 0},
+      {"question": "What is the ultimate aim, according to the writer?", "options": ["To stop people from travelling", "To build more hotels", "To keep places worth visiting and liveable for residents"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-the-economics-of-attention",
+    "title": "The Economics of Attention",
+    "turkish_title": "Dikkatin Ekonomisi",
+    "level": "C2",
+    "category": "Teknoloji & Toplum",
+    "content": "Half a century ago, the economist and psychologist Herbert Simon made an observation that now seems prophetic: a wealth of information creates a poverty of attention. When information is scarce, the challenge is to acquire it; when it is abundant, the scarce resource becomes the capacity of human beings to notice, absorb and reflect upon it. Simon could hardly have anticipated the scale on which his insight would be vindicated.\n\nMuch of the contemporary digital economy is organised, explicitly or implicitly, around the competition for that scarce resource. Services offered free of charge are typically financed by advertising, and advertising revenue depends on the quantity of attention a platform can capture and the precision with which it can be targeted. It follows that the incentives of such platforms are not necessarily aligned with the interests of their users. A feed optimised to maximise the time we spend scrolling is not obviously the same thing as a feed optimised to leave us informed, rested or content.\n\nThe techniques employed are rarely sinister in any cinematic sense; they are, rather, the cumulative product of countless incremental experiments. Infinite scrolling removes the natural stopping points that the end of a page or a newspaper once provided. Variable rewards, the unpredictable arrival of a message or a 'like', exploit tendencies that behavioural psychologists have long documented. Recommendation systems learn, with remarkable efficiency, which content provokes us, and outrage and anxiety are often more engaging than nuance.\n\nIt would be facile, however, to cast users merely as passive victims. The same technologies have democratised publishing, connected dispersed communities and given marginalised voices an audience previously denied them. Nor is the commodification of attention new: newspapers, radio and television have long sold their audiences to advertisers. What distinguishes the present moment is the intimacy of the devices involved, carried in our pockets and consulted dozens of times a day, and the granularity of the data they gather.\n\nThe responses under discussion range from the regulatory, such as restrictions on targeted advertising or obligations to disclose how recommendation algorithms operate, to the personal: disabling notifications, curating feeds deliberately, reserving stretches of time for uninterrupted thought. Underlying all of them is a recognition that attention is not merely an economic commodity. What we attend to, over the course of a life, is in a very real sense what that life consists of.",
+    "turkish_summary": "Herbert Simon'ın dediği gibi bilgi bolluğu dikkat kıtlığı yaratır. Dijital ekonominin büyük kısmı, reklam gelirini artırmak için bu kıt kaynağı ele geçirmeye dayanır ve platformların teşvikleri kullanıcıların çıkarıyla örtüşmeyebilir. Sonsuz kaydırma, değişken ödüller ve öfkeyi öne çıkaran öneri sistemleri bunun araçlarıdır. Bununla birlikte bu teknolojiler yayıncılığı demokratikleştirmiştir. Çözümler düzenlemelerden kişisel alışkanlıklara uzanıyor; çünkü neye dikkat ettiğimiz hayatımızın kendisidir.",
+    "key_words": [
+      {"word": "scarce", "translation": "kıt, az bulunur"},
+      {"word": "abundant", "translation": "bol"},
+      {"word": "incentive", "translation": "teşvik"},
+      {"word": "cumulative", "translation": "birikimli, kümülatif"},
+      {"word": "nuance", "translation": "nüans, ince ayrım"}
+    ],
+    "questions": [
+      {"question": "What did Herbert Simon observe?", "options": ["That information is always scarce", "That a wealth of information creates a poverty of attention", "That advertising is unnecessary"], "answer": 1},
+      {"question": "Why might platforms' incentives differ from users' interests?", "options": ["Revenue depends on capturing as much attention as possible", "Users pay too much for the services", "Platforms do not use advertising"], "answer": 0},
+      {"question": "According to the writer, what distinguishes the present moment from earlier media?", "options": ["Advertising has disappeared", "Newspapers are more popular", "The intimacy of the devices and the detail of the data they gather"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-the-impossible-art-of-translation",
+    "title": "The Impossible Art of Translation",
+    "turkish_title": "Çevirinin İmkânsız Sanatı",
+    "level": "C2",
+    "category": "Dil & Edebiyat",
+    "content": "There is an Italian saying, traduttore, traditore, 'translator, traitor', whose very form demonstrates the predicament it describes. In Italian the two words are separated by a single letter and their near-identity is the whole point; rendered into English, the wordplay evaporates, and what remains is a rather blunt accusation. Any translator who has wrestled with a pun, a proverb or a line of poetry will recognise the dilemma: fidelity to the words and fidelity to their effect are frequently incompatible.\n\nThe naive view of translation holds that every word in one language has a counterpart in another, so that the translator's task is essentially one of substitution. Practitioners know otherwise. Languages carve up experience differently; they encode different grammatical obligations; their words carry distinct connotations, histories and registers. A Turkish text that shifts between the familiar 'sen' and the formal 'siz' conveys gradations of intimacy and respect that English, having abandoned 'thou' centuries ago, must signal by other means: a change of tone, a choice of name, perhaps an added gesture. Every such decision is an interpretation.\n\nTranslators have long debated how visible their interventions should be. One tradition prizes fluency, producing a text that reads as though it had been written in the target language. Critics of this approach contend that it domesticates the foreign, smoothing away the very strangeness that might have enriched the reader. An alternative tradition deliberately retains traces of the original's syntax and imagery, accepting a degree of awkwardness in exchange for a sense of otherness. Neither strategy is inherently superior; each sacrifices something.\n\nMachine translation has transformed the economics of the field, and for many routine purposes, such as grasping the gist of an email or a menu, it is astonishingly serviceable. Yet literature, diplomacy and law expose its limitations, for in these domains ambiguity is often deliberate and consequential, and what is left unsaid may matter as much as what is said. Here, translation remains less a mechanical conversion than a form of rewriting, demanding both humility before the original and the creative audacity to recreate it.\n\nPerhaps translation is impossible only if we expect perfection. Judged instead as a series of informed and accountable choices, it is one of the most remarkable feats of human understanding: the means by which a reader in Ankara can weep over a novel written in Lagos or Lisbon.",
+    "turkish_summary": "İtalyanca 'traduttore, traditore' sözü çevirinin açmazını gösterir: kelimelere sadakat ile etkiye sadakat çoğu zaman bağdaşmaz. Diller deneyimi farklı biçimlerde böler ve her çeviri kararı bir yorumdur; örneğin Türkçedeki 'sen' ve 'siz' ayrımı İngilizceye başka yollarla aktarılmalıdır. Akıcılığı ya da yabancılığı korumayı öne çıkaran yaklaşımlar vardır. Makine çevirisi gündelik işler için yeterli olsa da edebiyat, diplomasi ve hukukta sınırlıdır.",
+    "key_words": [
+      {"word": "predicament", "translation": "açmaz, çıkmaz"},
+      {"word": "fidelity", "translation": "sadakat, aslına uygunluk"},
+      {"word": "connotation", "translation": "yan anlam, çağrışım"},
+      {"word": "gist", "translation": "ana fikir, öz"},
+      {"word": "ambiguity", "translation": "belirsizlik, çok anlamlılık"}
+    ],
+    "questions": [
+      {"question": "Why does the Italian saying lose something in English?", "options": ["English has no word for translator", "The wordplay between the two similar words disappears", "Italians do not use it any more"], "answer": 1},
+      {"question": "What do critics say about translations that prize fluency?", "options": ["They domesticate the foreign and remove its strangeness", "They are always inaccurate", "They are too difficult to read"], "answer": 0},
+      {"question": "Where are the limitations of machine translation most exposed?", "options": ["In menus", "In routine emails", "In literature, diplomacy and law"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-certainty-and-scientific-consensus",
+    "title": "Certainty, Doubt and Scientific Consensus",
+    "turkish_title": "Kesinlik, Şüphe ve Bilimsel Uzlaşı",
+    "level": "C2",
+    "category": "Bilim & Felsefe",
+    "content": "Public debates about science frequently founder on a misunderstanding of what science claims to offer. Critics of a well-established finding sometimes argue that because scientists admit uncertainty, their conclusions can be dismissed as mere opinion. Defenders, conversely, occasionally present findings as settled beyond any conceivable revision. Both positions misconstrue the nature of scientific knowledge, which is at once provisional and, in many cases, extraordinarily reliable.\n\nThe provisionality is genuine. Scientific claims are, in principle, always open to revision in the light of new evidence, and the history of science contains celebrated instances of confident theories being overturned or, more often, refined and absorbed into broader frameworks. Newtonian mechanics was not so much refuted by relativity as shown to be an exceptionally accurate approximation within certain limits. This willingness to revise is not a weakness to be apologised for; it is the very mechanism that allows errors to be detected and corrected.\n\nYet provisional does not mean arbitrary. Confidence in a scientific conclusion is warranted when multiple independent lines of evidence, gathered by different methods and different groups of researchers, converge on the same answer, and when the conclusion has survived sustained attempts to falsify it. Under such circumstances, the probability that the consensus is fundamentally mistaken may be very small indeed, even if it can never be reduced to zero. To treat every claim that falls short of absolute certainty as equally doubtful is to discard the distinctions on which rational decision-making depends.\n\nConsensus, it must be acknowledged, is not infallible, and appeals to authority can be abused. There have been episodes in which prevailing opinion was mistaken, and dissenters were eventually vindicated. But such episodes are generally resolved through better evidence rather than rhetorical persistence, and for every vindicated dissenter there are many whose objections simply proved unfounded. The appropriate response to a consensus is therefore neither deference nor reflexive suspicion, but an informed assessment of the evidence on which it rests and of the institutions that produced it.\n\nFor non-specialists, who cannot personally evaluate every study, this inevitably involves a degree of trust. That trust is best placed not in individual experts or in confident pronouncements, but in processes: peer review, replication, open data and the willingness of a field to publicise its own mistakes. A science that conceals its uncertainties deserves less confidence, not more.",
+    "turkish_summary": "Bilimsel bilgi hem geçicidir hem de çoğu durumda son derece güvenilirdir. Yeni kanıtlar ışığında değiştirilebilmesi bir zayıflık değil, hataların düzeltilmesini sağlayan mekanizmadır. Farklı yöntemlerle elde edilen bağımsız kanıtlar aynı sonuca ulaştığında güven haklıdır. Uzlaşı yanılmaz değildir, ancak doğru tepki ne körü körüne kabul ne de refleks şüphedir; güven, hakem değerlendirmesi ve tekrarlanabilirlik gibi süreçlere duyulmalıdır.",
+    "key_words": [
+      {"word": "provisional", "translation": "geçici"},
+      {"word": "refute", "translation": "çürütmek"},
+      {"word": "converge", "translation": "bir noktada birleşmek"},
+      {"word": "infallible", "translation": "yanılmaz"},
+      {"word": "deference", "translation": "saygıyla boyun eğme"}
+    ],
+    "questions": [
+      {"question": "How does the writer describe the relationship between Newtonian mechanics and relativity?", "options": ["Relativity proved Newton completely wrong", "Newtonian mechanics is an accurate approximation within certain limits", "They are unrelated theories"], "answer": 1},
+      {"question": "When is confidence in a scientific conclusion warranted?", "options": ["When independent lines of evidence converge and attempts to falsify it fail", "When a famous scientist supports it", "When there is no uncertainty at all"], "answer": 0},
+      {"question": "Where should non-specialists place their trust, according to the writer?", "options": ["In confident pronouncements", "In individual experts", "In processes such as peer review and replication"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-the-uses-of-nostalgia",
+    "title": "The Uses of Nostalgia",
+    "turkish_title": "Nostaljinin İşlevleri",
+    "level": "C2",
+    "category": "Psikoloji & Kültür",
+    "content": "The word 'nostalgia' was coined in the late seventeenth century by a Swiss medical student to describe a malady observed among soldiers serving far from home, whose longing for their native valleys was thought capable of causing fever, despair and even death. Composed from the Greek for 'homecoming' and 'pain', it was for a long time regarded as a disorder to be cured. Today the term has drifted far from its clinical origins, and the emotion it names has become the subject of considerable psychological interest and cultural suspicion alike.\n\nThe suspicion is understandable. Nostalgia is notoriously selective, gilding the past while airbrushing its hardships. Politicians invoke lost golden ages that, on closer inspection, were golden only for some; advertisers exploit a yearning for childhood to sell products that bear little relation to it. Collective nostalgia can harden into a refusal to accept that societies change, and a conviction that every change must be a decline.\n\nPsychological research, however, paints a more nuanced picture of nostalgia at the personal level. Experimental studies suggest that recalling cherished memories tends to increase feelings of social connectedness, to bolster a sense that one's life has continuity and meaning, and, intriguingly, to make people feel physically warmer on cold days. Nostalgic reverie appears to be triggered disproportionately by loneliness, uncertainty and transitions, which raises the possibility that it functions less as an escape from the present than as a resource for coping with it: a way of reminding ourselves that we have been loved and have endured difficulties before.\n\nThe distinction, perhaps, lies in what nostalgia is used for. A nostalgia that seeks to restore the past literally, to rebuild it brick by brick, is likely to be both futile and, at a political level, dangerous. A nostalgia that reflects upon the past, acknowledging its imperfections and its irrecoverability, can instead nourish the present, prompting us to rekindle friendships, preserve traditions worth keeping or recover values we have neglected.\n\nThere is a certain irony in the fact that the emotion most associated with looking backwards may prove so useful for moving forward. Yet that is perhaps the deepest truth about memory itself: we revisit the past not to live there, but to understand who we have become.",
+    "turkish_summary": "'Nostalji' kelimesi on yedinci yüzyılda yurtlarından uzaktaki askerlerde görülen bir hastalığı tanımlamak için türetildi. Nostalji seçicidir: geçmişi güzelleştirir ve politikacılar ile reklamcılar tarafından istismar edilebilir. Ancak psikolojik araştırmalar, kişisel nostaljinin sosyal bağlılık ve anlam duygusunu güçlendirebildiğini, özellikle yalnızlık ve belirsizlik dönemlerinde başa çıkma kaynağı olabileceğini gösteriyor. Önemli olan geçmişi geri getirmeye değil, ondan anlam çıkarmaya çalışmaktır.",
+    "key_words": [
+      {"word": "malady", "translation": "hastalık, dert"},
+      {"word": "longing", "translation": "özlem"},
+      {"word": "yearning", "translation": "hasret, özlem"},
+      {"word": "futile", "translation": "boşuna, nafile"},
+      {"word": "irony", "translation": "ironi"}
+    ],
+    "questions": [
+      {"question": "How was nostalgia originally understood?", "options": ["As a pleasant hobby", "As a medical disorder affecting soldiers far from home", "As a type of political speech"], "answer": 1},
+      {"question": "What does research suggest personal nostalgia can do?", "options": ["Increase feelings of social connectedness and meaning", "Always cause despair", "Make people forget the past"], "answer": 0},
+      {"question": "Which kind of nostalgia does the writer consider dangerous?", "options": ["Nostalgia that reflects on imperfections", "Nostalgia that rekindles friendships", "Nostalgia that tries to restore the past literally"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-the-trouble-with-meritocracy",
+    "title": "The Trouble with Meritocracy",
+    "turkish_title": "Liyakat Düzeninin Sorunları",
+    "level": "C2",
+    "category": "Toplum & Felsefe",
+    "content": "Few principles command such broad assent in modern societies as the idea that positions and rewards should be distributed according to merit rather than birth, wealth or connections. Who could object to the proposition that the most capable surgeon should perform the operation, or that a scholarship should go to the most promising student? It is all the more striking, then, that the term 'meritocracy' was coined not as an ideal but as a warning. The British sociologist Michael Young introduced it in a satirical work of 1958 depicting a society in which an elite selected by intelligence tests had become as entrenched and complacent as any aristocracy.\n\nYoung's concern was not that merit is irrelevant, but that a system which claims to reward it can generate distinctive pathologies. The first is the difficulty of measuring merit fairly. Examinations and credentials are shaped by the circumstances in which ability develops: children whose parents can afford tutoring, quiet study spaces and extracurricular enrichment enter the competition with substantial advantages. Where these advantages compound across generations, a supposedly meritocratic system may reproduce inequality while lending it a veneer of legitimacy.\n\nThe second pathology is moral rather than procedural. If success is believed to be wholly earned, then failure is implicitly deserved. Successful individuals may come to regard their position as a just reward for their own efforts, overlooking the role of luck in talents, upbringing and opportunity. Those who fall behind, meanwhile, are denied even the consolation of attributing their fate to circumstance. Some commentators have suggested that this dynamic contributes to the resentment and polarisation visible in a number of contemporary democracies.\n\nNone of this amounts to an argument for abandoning merit as a criterion. The alternatives, nepotism, inherited privilege or arbitrary selection, are plainly worse. The challenge is rather to temper it: to broaden opportunity long before the moment of selection, to recognise forms of contribution that do not translate into credentials, and to cultivate among the successful a sense of humility and obligation rather than entitlement.\n\nA society may reasonably reward talent and effort. What it cannot afford is to forget how much of what we call merit is itself a gift.",
+    "turkish_summary": "Konumların doğuma ya da bağlantılara göre değil liyakate göre dağıtılması geniş kabul görür; ancak 'meritokrasi' terimi Michael Young tarafından bir uyarı olarak türetildi. İlk sorun liyakatin adil ölçülememesidir: imkânlı ailelerin çocukları avantajlı başlar ve eşitsizlik meşru görünümle yeniden üretilir. İkinci sorun ahlakidir: başarı tamamen hak edilmiş sayılırsa başarısızlık da hak edilmiş sayılır. Yazar liyakatten vazgeçmeyi değil, onu fırsat eşitliği ve alçakgönüllülükle dengelemeyi öneriyor.",
+    "key_words": [
+      {"word": "merit", "translation": "liyakat, hak ediş"},
+      {"word": "satirical", "translation": "hicivli, alaycı"},
+      {"word": "entrenched", "translation": "kökleşmiş"},
+      {"word": "legitimacy", "translation": "meşruiyet"},
+      {"word": "entitlement", "translation": "hak iddiası, ayrıcalık duygusu"}
+    ],
+    "questions": [
+      {"question": "Why did Michael Young coin the term 'meritocracy'?", "options": ["To describe an ideal society", "As a warning in a satirical work", "To promote intelligence tests"], "answer": 1},
+      {"question": "What is the 'moral pathology' described in the text?", "options": ["If success is seen as wholly earned, failure seems deserved", "Exams are too difficult", "Surgeons are not selected by merit"], "answer": 0},
+      {"question": "What does the writer recommend?", "options": ["Abandoning merit completely", "Returning to inherited privilege", "Tempering merit by broadening opportunity and encouraging humility"], "answer": 2}
+    ]
+  },
+  {
+    "id": "c2-in-praise-of-silence",
+    "title": "In Praise of Silence",
+    "turkish_title": "Sessizliğe Övgü",
+    "level": "C2",
+    "category": "Kültür & Yaşam",
+    "content": "Silence has acquired something of a bad reputation. In conversation it is frequently experienced as awkward, a gap to be filled as quickly as possible; in public spaces it has become a rarity, displaced by background music, traffic and the perpetual murmur of devices. Many people now find total quiet faintly unnerving, reaching instinctively for headphones or a television that will provide company even when nobody is listening.\n\nYet across a remarkable range of cultures and traditions, silence has been regarded not as an absence but as a presence: a condition in which certain kinds of attention, reflection and understanding become possible. Monastic communities have long organised their days around periods of silence; Quaker meetings for worship may unfold largely without words; in parts of Finland and Japan, comfortable silence in conversation is often considered a mark of mutual ease rather than of hostility or boredom. Such practices suggest that the discomfort many of us feel is less a natural reaction than a learned one.\n\nThere are practical as well as cultural arguments for cultivating silence. Chronic exposure to environmental noise has been associated with disturbed sleep and stress, and public health authorities increasingly treat it as a genuine hazard rather than a mere annoyance. On a more modest scale, many writers, scientists and artists have testified to the necessity of uninterrupted quiet for sustained thought. Ideas that require patience to emerge are easily dispersed by constant stimulation.\n\nSilence also has a social dimension that is easily overlooked. To listen properly, one must refrain from merely waiting for one's turn to speak, and tolerate the pauses in which another person gathers their thoughts. Teachers who wait a few seconds longer after asking a question often find that more students attempt an answer, and that their answers are more considered. In negotiation and in grief alike, the restraint not to fill every silence can communicate more than words.\n\nNone of this requires retreating to a monastery. It may be enough to walk without headphones occasionally, to leave a pause in conversation unfilled, or to preserve a portion of each day free from deliberate input. Silence, in this sense, is not emptiness. It is the space in which we can finally hear what we think.",
+    "turkish_summary": "Sessizlik günümüzde tuhaf ve rahatsız edici bulunuyor; kamusal alanlar müzik ve gürültüyle dolu. Oysa manastırlardan Quaker toplantılarına, Finlandiya ve Japonya'daki sohbet alışkanlıklarına kadar pek çok kültür sessizliği bir yokluk değil, dikkat ve düşünme imkânı olarak görür. Sürekli gürültü uykuyu ve stresi etkileyebilir; sessizlik derin düşünmeye ve gerçekten dinlemeye alan açar. Yazar gündelik hayatta küçük sessizlik alanları bırakmayı öneriyor.",
+    "key_words": [
+      {"word": "perpetual", "translation": "sürekli, daimi"},
+      {"word": "cultivate", "translation": "geliştirmek, yetiştirmek"},
+      {"word": "hazard", "translation": "tehlike, risk"},
+      {"word": "refrain", "translation": "kendini tutmak, sakınmak"},
+      {"word": "restraint", "translation": "ölçülülük, kendini tutma"}
+    ],
+    "questions": [
+      {"question": "What do the practices of various cultures suggest about discomfort with silence?", "options": ["It is universal and natural", "It is largely learned rather than natural", "It only exists in Finland"], "answer": 1},
+      {"question": "What do teachers find when they wait a few seconds longer after a question?", "options": ["More students attempt an answer", "Students become bored", "Nobody answers"], "answer": 0},
+      {"question": "What does the writer suggest in the final paragraph?", "options": ["Moving to a monastery", "Never wearing headphones again", "Leaving small spaces of silence in daily life"], "answer": 2}
+    ]
+  }
+]

@@ -38,6 +38,11 @@ def get_random_words(
     """Oyunlar için çevirileri birbirinden farklı rastgele kelimeler döndürür."""
     return word_service.get_random_words(db, count=count, level=level)
 
+@router.get("/lookup", response_model=WordResponse)
+def lookup_word(q: str = Query(..., min_length=1, max_length=40), db: Session = Depends(get_db)):
+    """Okuma metninde dokunulan kelimeyi kök biçimiyle bulur (walked -> walk)."""
+    return word_service.lookup_word(db, q)
+
 @router.get("/search/{word}", response_model=WordResponse)
 def search_word(word: str, db: Session = Depends(get_db)):
     """Kelime arama ve detay getirme endpointi."""
