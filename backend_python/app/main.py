@@ -22,7 +22,9 @@ from app.schemas.quiz_schema import LeaderboardUser
 from app.services.dictionary_loader import sync_dictionary
 from typing import List
 import os
+from pathlib import Path
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from fastapi.staticfiles import StaticFiles
 
 # Veritabanında tabloları otomatik oluşturur
 Base.metadata.create_all(bind=engine)
@@ -72,8 +74,23 @@ app.include_router(reading_router, prefix="/api/reading", tags=["Okuma"])
 app.include_router(friend_router, prefix="/api/friends", tags=["Arkadaşlar & Sosyal"])
 app.include_router(note_router, prefix="/api/notes", tags=["Kelimelerim & Notlar"])
 
-@app.get("/", summary="API Kök Durumu")
+WEB_DIR = Path(__file__).resolve().parents[2] / "sozegitim-frontend_temel-2" / "build" / "web"
+
+
+def web_build_ready() -> bool:
+    return (WEB_DIR / "index.html").is_file()
+
+
+@app.get("/", summary="Web uygulaması veya API kök durumu", response_model=None)
 def root():
+    # Web derlemesi varsa tarayıcıdan http://<ip>:8000 açıldığında uygulama gelir
+    if web_build_ready():
+        return FileResponse(WEB_DIR / "index.html", headers={"Cache-Control": "no-cache"})
+    return api_status()
+
+
+@app.get("/api/status", summary="API Kök Durumu")
+def api_status():
     return {
         "status": "online",
         "app": "SözEğitim API",
@@ -116,3 +133,8 @@ def download_apk():
 @app.get("/indir", summary="APK İndirme Bağlantısı")
 def qr_page():
     return RedirectResponse("/api/download/apk")
+
+
+# Web uygulamasının dosyaları (main.dart.js, assets/...) en sonda eklenir; API yolları önce eşleşir
+if web_build_ready():
+    app.mount("/", StaticFiles(directory=WEB_DIR, html=True, check_dir=False), name="web")

@@ -69,3 +69,16 @@ def test_counts_cover_all_levels(client):
 def test_random_words_have_distinct_translations(client):
     words = client.get("/api/words/random?count=20").json()
     assert len({w["translation"] for w in words}) == len(words)
+
+
+def test_status_and_web_app(client):
+    from app.main import web_build_ready
+
+    assert client.get("/api/status").json()["status"] == "online"
+    root = client.get("/")
+    assert root.status_code == 200
+    if web_build_ready():
+        assert "text/html" in root.headers["content-type"]
+        assert client.get("/flutter_bootstrap.js").status_code == 200
+    # Web dosyaları API yollarını gölgelememeli
+    assert client.get("/api/reading/olmayan-metin").json()["detail"] == "Metin bulunamadı"
